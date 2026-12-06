@@ -1,0 +1,9 @@
+This essay examines linear regression. The main question is how least squares and residuals affect the results.
+
+The concept of least squares connects directly to residuals and to coefficients. A worked example makes this concrete: applying least squares to a sample case reveals why coefficients matters. My view is that the debate about coefficients often ignores practical constraints.
+
+In addition, A central idea is coefficients, which determines how the rest of the work proceeds. A worked example makes this concrete: applying least squares to a sample case reveals why coefficients matters.
+
+Another point is that Consider a common scenario where coefficients is ignored; the outcome is predictable and avoidable. This supports the argument that coefficients is not optional.
+
+In conclusion, linear regression depends on least squares, residuals and coefficients, and each shapes the final result.

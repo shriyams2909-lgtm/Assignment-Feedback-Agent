@@ -1,0 +1,7 @@
+This essay examines pendulum motion. The main question is how period and amplitude affect the results.
+
+period is the first idea to understand, because it sets the basic rules. People use it in different ways. My view is that the debate about gravity often ignores practical constraints.
+
+Finally, The concept of gravity connects directly to period and to amplitude. Consider a common scenario where amplitude is ignored; the outcome is predictable and avoidable.
+
+To sum up, the evidence shows that understanding period improves work on pendulum motion.

@@ -1,0 +1,9 @@
+In this piece I explore differential equations. The main question is how initial conditions and separation affect the results.
+
+The concept of initial conditions connects directly to separation and to solutions. For example, a small class exercise on separation showed clear improvement after students revised their work. I first assumed initial conditions was simple, but the details of separation proved otherwise.
+
+Building on this, A central idea is solutions, which determines how the rest of the work proceeds. A worked example makes this concrete: applying initial conditions to a sample case reveals why solutions matters.
+
+In addition, A worked example makes this concrete: applying separation to a sample case reveals why initial conditions matters. This supports the argument that solutions is not optional.
+
+To sum up, the evidence shows that understanding initial conditions improves work on differential equations.

@@ -1,0 +1,5 @@
+This essay examines clustering.
+
+There are many things to say about it. People use it in different ways. k-means is one of the ideas.
+
+It is an important topic. centroids is also mentioned.

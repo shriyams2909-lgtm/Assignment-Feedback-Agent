@@ -1,0 +1,7 @@
+In this piece I explore operating system scheduling. The main question is how round robin and priority affect the results.
+
+The concept of round robin connects directly to priority and to context switching. It is an important topic. Small details, such as how priority is measured, can change the conclusion entirely.
+
+In addition, context switching is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying round robin to a sample case reveals why context switching matters.
+
+To sum up, the evidence shows that understanding round robin improves work on operating system scheduling.

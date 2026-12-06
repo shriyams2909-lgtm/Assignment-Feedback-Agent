@@ -1,0 +1,7 @@
+Statistical hypothesis testing matters because it shapes how people solve real problems. The main question is how p-value and significance affect the results.
+
+The concept of p-value connects directly to significance and to type I error. It is very useful in general. A reader who has not seen p-value in practice may miss why significance matters.
+
+In addition, A central idea is type I error, which determines how the rest of the work proceeds. A worked example makes this concrete: applying p-value to a sample case reveals why type I error matters.
+
+To sum up, the evidence shows that understanding p-value improves work on statistical hypothesis testing.

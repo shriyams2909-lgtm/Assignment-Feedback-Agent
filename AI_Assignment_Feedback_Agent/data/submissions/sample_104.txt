@@ -1,0 +1,7 @@
+Linked lists matters because it shapes how people solve real problems. The main question is how pointers and insertion affect the results.
+
+The concept of pointers connects directly to insertion and to reversal. People use it in different ways. From my own experience, the most surprising part was how insertion changed the outcome.
+
+In addition, reversal is the first idea to understand, because it sets the basic rules. Consider a common scenario where insertion is ignored; the outcome is predictable and avoidable.
+
+To sum up, the evidence shows that understanding pointers improves work on linked lists.

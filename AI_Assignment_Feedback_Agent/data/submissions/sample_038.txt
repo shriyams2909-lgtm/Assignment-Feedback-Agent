@@ -1,0 +1,7 @@
+Integration by parts matters because it shapes how people solve real problems. The main question is how antiderivative and boundary terms affect the results.
+
+The concept of antiderivative connects directly to boundary terms and to substitution. It is very useful in general. I first assumed antiderivative was simple, but the details of boundary terms proved otherwise.
+
+Finally, The concept of substitution connects directly to antiderivative and to boundary terms. For example, a small class exercise on boundary terms showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding antiderivative improves work on integration by parts.

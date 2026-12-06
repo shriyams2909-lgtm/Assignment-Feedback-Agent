@@ -1,0 +1,5 @@
+Cloud deployment matters because it shapes how people solve real problems.
+
+It is very useful in general. People use it in different ways. containers is one of the ideas.
+
+People use it in different ways. autoscaling is also mentioned.

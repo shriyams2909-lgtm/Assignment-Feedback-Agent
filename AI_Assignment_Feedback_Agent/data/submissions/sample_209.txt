@@ -1,0 +1,9 @@
+In this piece I explore graph traversal. The main question is how breadth-first and depth-first affect the results.
+
+breadth-first is the first idea to understand, because it sets the basic rules. Consider a common scenario where depth-first is ignored; the outcome is predictable and avoidable. Several colleagues disagreed about breadth-first, which made the analysis more useful.
+
+In addition, adjacency list is the first idea to understand, because it sets the basic rules. Consider a common scenario where depth-first is ignored; the outcome is predictable and avoidable.
+
+Finally, A worked example makes this concrete: applying depth-first to a sample case reveals why breadth-first matters. This supports the argument that adjacency list is not optional.
+
+In conclusion, graph traversal depends on breadth-first, depth-first and adjacency list, and each shapes the final result.

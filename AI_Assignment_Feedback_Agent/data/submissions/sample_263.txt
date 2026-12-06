@@ -1,0 +1,9 @@
+This essay examines linear regression. The main question is how least squares and residuals affect the results.
+
+The concept of least squares connects directly to residuals and to coefficients. Consider a common scenario where residuals is ignored; the outcome is predictable and avoidable. From my own experience, the most surprising part was how residuals changed the outcome.
+
+Another point is that The concept of coefficients connects directly to least squares and to residuals. For example, a small class exercise on residuals showed clear improvement after students revised their work.
+
+Another point is that A worked example makes this concrete: applying residuals to a sample case reveals why least squares matters. This supports the argument that coefficients is not optional.
+
+To sum up, the evidence shows that understanding least squares improves work on linear regression.

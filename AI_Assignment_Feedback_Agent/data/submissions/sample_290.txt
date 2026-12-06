@@ -1,0 +1,7 @@
+In this piece I explore hash tables. The main question is how collisions and load factor affect the results.
+
+collisions is the first idea to understand, because it sets the basic rules. There are many things to say about it. The trade-off between collisions and hash function is where most of the difficulty lies.
+
+Another point is that A central idea is hash function, which determines how the rest of the work proceeds. For example, a small class exercise on load factor showed clear improvement after students revised their work.
+
+In conclusion, hash tables depends on collisions, load factor and hash function, and each shapes the final result.

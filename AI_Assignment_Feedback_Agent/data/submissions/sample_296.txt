@@ -1,0 +1,9 @@
+In this piece I explore reaction rates. The main question is how temperature and catalysts affect the results.
+
+A central idea is temperature, which determines how the rest of the work proceeds. For example, a small class exercise on catalysts showed clear improvement after students revised their work. A reader who has not seen temperature in practice may miss why catalysts matters.
+
+Finally, A central idea is concentration, which determines how the rest of the work proceeds. For example, a small class exercise on catalysts showed clear improvement after students revised their work.
+
+Building on this, A worked example makes this concrete: applying catalysts to a sample case reveals why temperature matters. This supports the argument that concentration is not optional.
+
+In conclusion, reaction rates depends on temperature, catalysts and concentration, and each shapes the final result.

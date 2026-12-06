@@ -1,0 +1,9 @@
+This essay examines version control systems. The main question is how commits and branches affect the results.
+
+commits is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying commits to a sample case reveals why merge conflicts matters. I first assumed commits was simple, but the details of branches proved otherwise.
+
+Finally, A central idea is merge conflicts, which determines how the rest of the work proceeds. For example, a small class exercise on branches showed clear improvement after students revised their work.
+
+Building on this, For example, a small class exercise on merge conflicts showed clear improvement after students revised their work. This supports the argument that merge conflicts is not optional.
+
+To sum up, the evidence shows that understanding commits improves work on version control systems.

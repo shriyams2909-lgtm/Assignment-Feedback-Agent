@@ -1,0 +1,7 @@
+In this piece I explore decision trees. The main question is how entropy and splits affect the results.
+
+entropy is the first idea to understand, because it sets the basic rules. There are many things to say about it. My view is that the debate about overfitting often ignores practical constraints.
+
+Building on this, overfitting is the first idea to understand, because it sets the basic rules. For example, a small class exercise on splits showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding entropy improves work on decision trees.

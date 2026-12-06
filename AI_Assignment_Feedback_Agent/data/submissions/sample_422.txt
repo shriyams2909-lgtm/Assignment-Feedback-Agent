@@ -1,0 +1,9 @@
+In this piece I explore integration by parts. The main question is how antiderivative and boundary terms affect the results.
+
+The concept of antiderivative connects directly to boundary terms and to substitution. For example, a small class exercise on boundary terms showed clear improvement after students revised their work. From my own experience, the most surprising part was how boundary terms changed the outcome.
+
+Another point is that substitution is the first idea to understand, because it sets the basic rules. Consider a common scenario where boundary terms is ignored; the outcome is predictable and avoidable.
+
+Building on this, For example, a small class exercise on substitution showed clear improvement after students revised their work. This supports the argument that substitution is not optional.
+
+In conclusion, integration by parts depends on antiderivative, boundary terms and substitution, and each shapes the final result.

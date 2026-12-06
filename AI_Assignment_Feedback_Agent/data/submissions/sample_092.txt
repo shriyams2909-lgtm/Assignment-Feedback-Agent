@@ -1,0 +1,7 @@
+This essay examines linear regression. The main question is how least squares and residuals affect the results.
+
+least squares is the first idea to understand, because it sets the basic rules. People use it in different ways. A reader who has not seen least squares in practice may miss why residuals matters.
+
+Another point is that coefficients is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying least squares to a sample case reveals why coefficients matters.
+
+In conclusion, linear regression depends on least squares, residuals and coefficients, and each shapes the final result.

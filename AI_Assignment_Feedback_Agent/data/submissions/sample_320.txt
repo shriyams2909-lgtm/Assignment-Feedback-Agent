@@ -1,0 +1,9 @@
+Graph theory matters because it shapes how people solve real problems. The main question is how vertices and edges affect the results.
+
+vertices is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying vertices to a sample case reveals why shortest path matters. A reader who has not seen vertices in practice may miss why edges matters.
+
+Moreover, A central idea is shortest path, which determines how the rest of the work proceeds. For example, a small class exercise on edges showed clear improvement after students revised their work.
+
+Building on this, For example, a small class exercise on shortest path showed clear improvement after students revised their work. This supports the argument that shortest path is not optional.
+
+To sum up, the evidence shows that understanding vertices improves work on graph theory.

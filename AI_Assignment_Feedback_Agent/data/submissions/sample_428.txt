@@ -1,0 +1,7 @@
+In this piece I explore decision trees. The main question is how entropy and splits affect the results.
+
+entropy is the first idea to understand, because it sets the basic rules. People use it in different ways. A reader who has not seen entropy in practice may miss why splits matters.
+
+Finally, A central idea is overfitting, which determines how the rest of the work proceeds. A worked example makes this concrete: applying entropy to a sample case reveals why overfitting matters.
+
+In conclusion, decision trees depends on entropy, splits and overfitting, and each shapes the final result.

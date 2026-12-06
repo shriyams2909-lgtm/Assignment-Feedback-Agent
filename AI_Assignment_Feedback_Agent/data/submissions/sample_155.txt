@@ -1,0 +1,9 @@
+This essay examines pendulum motion. The main question is how period and amplitude affect the results.
+
+A central idea is period, which determines how the rest of the work proceeds. A worked example makes this concrete: applying period to a sample case reveals why gravity matters. Working through amplitude step by step made the link to gravity much clearer to me.
+
+Another point is that The concept of gravity connects directly to period and to amplitude. Consider a common scenario where amplitude is ignored; the outcome is predictable and avoidable.
+
+Another point is that Consider a common scenario where gravity is ignored; the outcome is predictable and avoidable. This supports the argument that gravity is not optional.
+
+In conclusion, pendulum motion depends on period, amplitude and gravity, and each shapes the final result.

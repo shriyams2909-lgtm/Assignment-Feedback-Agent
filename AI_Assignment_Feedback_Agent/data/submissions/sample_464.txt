@@ -1,0 +1,5 @@
+This essay examines version control systems.
+
+It is an important topic. It is very useful in general. commits is one of the ideas.
+
+It is very useful in general. branches is also mentioned.

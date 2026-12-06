@@ -1,0 +1,7 @@
+In this piece I explore integration by parts. The main question is how antiderivative and boundary terms affect the results.
+
+The concept of antiderivative connects directly to boundary terms and to substitution. There are many things to say about it. Several colleagues disagreed about antiderivative, which made the analysis more useful.
+
+In addition, The concept of substitution connects directly to antiderivative and to boundary terms. A worked example makes this concrete: applying antiderivative to a sample case reveals why substitution matters.
+
+To sum up, the evidence shows that understanding antiderivative improves work on integration by parts.

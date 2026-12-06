@@ -1,0 +1,9 @@
+Clustering matters because it shapes how people solve real problems. The main question is how k-means and centroids affect the results.
+
+k-means is the first idea to understand, because it sets the basic rules. For example, a small class exercise on centroids showed clear improvement after students revised their work. Small details, such as how centroids is measured, can change the conclusion entirely.
+
+Moreover, silhouette score is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying k-means to a sample case reveals why silhouette score matters.
+
+Building on this, A worked example makes this concrete: applying centroids to a sample case reveals why k-means matters. This supports the argument that silhouette score is not optional.
+
+In conclusion, clustering depends on k-means, centroids and silhouette score, and each shapes the final result.

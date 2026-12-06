@@ -1,0 +1,9 @@
+This essay examines computer vision. The main question is how convolution and features affect the results.
+
+convolution is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying convolution to a sample case reveals why image classification matters. Several colleagues disagreed about convolution, which made the analysis more useful.
+
+In addition, image classification is the first idea to understand, because it sets the basic rules. For example, a small class exercise on features showed clear improvement after students revised their work.
+
+Another point is that Consider a common scenario where image classification is ignored; the outcome is predictable and avoidable. This supports the argument that image classification is not optional.
+
+To sum up, the evidence shows that understanding convolution improves work on computer vision.

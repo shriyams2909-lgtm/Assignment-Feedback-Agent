@@ -1,0 +1,5 @@
+This essay examines probability distributions.
+
+It is very useful in general. There are many things to say about it. expected value is one of the ideas.
+
+There are many things to say about it. variance is also mentioned.

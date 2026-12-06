@@ -1,0 +1,201 @@
+student_id,student_name,email,class_id,department,enrollment_date,role
+S001,Noah Gupta,noah.gupta.001@example.com,CLS-01,Engineering,2026-08-04,Student
+S002,Wen Jensen,wen.jensen.002@example.com,CLS-02,Natural Sciences,2026-08-06,Student
+S003,Olu Quintero,olu.quintero.003@example.com,CLS-03,Natural Sciences,2026-08-02,Student
+S004,Hiro Haddad,hiro.haddad.004@example.com,CLS-04,Computer Science,2026-08-06,Student
+S005,Asha Sato,asha.sato.005@example.com,CLS-05,Engineering,2026-08-04,Student
+S006,Sofia Haddad,sofia.haddad.006@example.com,CLS-06,Computer Science,2026-08-02,Student
+S007,Wen Ulrich,wen.ulrich.007@example.com,CLS-07,Computer Science,2026-08-04,Student
+S008,Chloe Bannerjee,chloe.bannerjee.008@example.com,CLS-08,English,2026-08-02,Student
+S009,Quinn Haddad,quinn.haddad.009@example.com,CLS-09,English,2026-08-08,Student
+S010,Grace Rao,grace.rao.010@example.com,CLS-10,Mathematics,2026-08-08,Student
+S011,Hiro Petrov,hiro.petrov.011@example.com,CLS-01,Natural Sciences,2026-08-04,Student
+S012,Dev Dimitrov,dev.dimitrov.012@example.com,CLS-02,Natural Sciences,2026-08-06,Student
+S013,Noah Nakamura,noah.nakamura.013@example.com,CLS-03,Natural Sciences,2026-08-01,Student
+S014,Victor Ulrich,victor.ulrich.014@example.com,CLS-04,Computer Science,2026-08-01,Student
+S015,Mira Yilmaz,mira.yilmaz.015@example.com,CLS-05,English,2026-08-02,Student
+S016,Hiro Gupta,hiro.gupta.016@example.com,CLS-06,Mathematics,2026-08-08,Student
+S017,Elena Nakamura,elena.nakamura.017@example.com,CLS-07,Mathematics,2026-08-05,Student
+S018,Olu Haddad,olu.haddad.018@example.com,CLS-08,Computer Science,2026-08-08,Student
+S019,Zane Rao,zane.rao.019@example.com,CLS-09,Computer Science,2026-08-01,Student
+S020,Uma Rao,uma.rao.020@example.com,CLS-10,Computer Science,2026-08-02,Student
+S021,Mateo Zhou,mateo.zhou.021@example.com,CLS-01,Mathematics,2026-08-03,Student
+S022,Noah Petrov,noah.petrov.022@example.com,CLS-02,Natural Sciences,2026-08-04,Student
+S023,Bruno Mensah,bruno.mensah.023@example.com,CLS-03,Computer Science,2026-08-03,Student
+S024,Mira Alder,mira.alder.024@example.com,CLS-04,Natural Sciences,2026-08-05,Student
+S025,Mateo Okafor,mateo.okafor.025@example.com,CLS-05,English,2026-08-07,Student
+S026,Wen Yilmaz,wen.yilmaz.026@example.com,CLS-06,Engineering,2026-08-08,Student
+S027,Elena Gupta,elena.gupta.027@example.com,CLS-07,English,2026-08-04,Student
+S028,Ben Sato,ben.sato.028@example.com,CLS-08,Engineering,2026-08-01,Student
+S029,Xavier Kowalski,xavier.kowalski.029@example.com,CLS-09,Computer Science,2026-08-01,Student
+S030,Sofia Petrov,sofia.petrov.030@example.com,CLS-10,Engineering,2026-08-03,Student
+S031,Ben Quintero,ben.quintero.031@example.com,CLS-01,Computer Science,2026-08-03,Student
+S032,Chloe Tanaka,chloe.tanaka.032@example.com,CLS-02,Computer Science,2026-08-04,Student
+S033,Mira Dimitrov,mira.dimitrov.033@example.com,CLS-03,Engineering,2026-08-04,Student
+S034,Sofia Tanaka,sofia.tanaka.034@example.com,CLS-04,Computer Science,2026-08-02,Student
+S035,Noah Varga,noah.varga.035@example.com,CLS-05,Engineering,2026-08-06,Student
+S036,Mateo Ibarra,mateo.ibarra.036@example.com,CLS-06,Mathematics,2026-08-06,Student
+S037,Hiro Ibarra,hiro.ibarra.037@example.com,CLS-07,Natural Sciences,2026-08-03,Student
+S038,Jamal Okafor,jamal.okafor.038@example.com,CLS-08,English,2026-08-02,Student
+S039,Asha Okafor,asha.okafor.039@example.com,CLS-09,Engineering,2026-08-02,Student
+S040,Chloe Rao,chloe.rao.040@example.com,CLS-10,Mathematics,2026-08-05,Student
+S041,Elena Lindqvist,elena.lindqvist.041@example.com,CLS-01,Computer Science,2026-08-04,Student
+S042,Liam Jensen,liam.jensen.042@example.com,CLS-02,Mathematics,2026-08-08,Student
+S043,Amara Rao,amara.rao.043@example.com,CLS-03,English,2026-08-01,Student
+S044,Victor Rao,victor.rao.044@example.com,CLS-04,English,2026-08-02,Student
+S045,Leila Eze,leila.eze.045@example.com,CLS-05,English,2026-08-02,Student
+S046,Leila Dimitrov,leila.dimitrov.046@example.com,CLS-06,Engineering,2026-08-03,Student
+S047,Isla Jensen,isla.jensen.047@example.com,CLS-07,Engineering,2026-08-04,Student
+S048,Wen Kowalski,wen.kowalski.048@example.com,CLS-08,Mathematics,2026-08-05,Student
+S049,Quinn Petrov,quinn.petrov.049@example.com,CLS-09,English,2026-08-01,Student
+S050,Chloe Ulrich,chloe.ulrich.050@example.com,CLS-10,Natural Sciences,2026-08-05,Student
+S051,Ben Alder,ben.alder.051@example.com,CLS-01,English,2026-08-03,Student
+S052,Uma Ibarra,uma.ibarra.052@example.com,CLS-02,Mathematics,2026-08-08,Student
+S053,Rohan Whitfield,rohan.whitfield.053@example.com,CLS-03,Natural Sciences,2026-08-01,Student
+S054,Dev Costa,dev.costa.054@example.com,CLS-04,Mathematics,2026-08-01,Student
+S055,Amara Lindqvist,amara.lindqvist.055@example.com,CLS-05,Engineering,2026-08-03,Student
+S056,Noah Eze,noah.eze.056@example.com,CLS-06,Computer Science,2026-08-05,Student
+S057,Liam Bannerjee,liam.bannerjee.057@example.com,CLS-07,English,2026-08-04,Student
+S058,Victor Haddad,victor.haddad.058@example.com,CLS-08,Computer Science,2026-08-06,Student
+S059,Yara Rao,yara.rao.059@example.com,CLS-09,Natural Sciences,2026-08-03,Student
+S060,Mateo Haddad,mateo.haddad.060@example.com,CLS-10,Mathematics,2026-08-03,Student
+S061,Leila Nakamura,leila.nakamura.061@example.com,CLS-01,Computer Science,2026-08-03,Student
+S062,Zane Nakamura,zane.nakamura.062@example.com,CLS-02,Mathematics,2026-08-05,Student
+S063,Farid Whitfield,farid.whitfield.063@example.com,CLS-03,Computer Science,2026-08-07,Student
+S064,Bruno Bannerjee,bruno.bannerjee.064@example.com,CLS-04,Natural Sciences,2026-08-04,Student
+S065,Grace Okafor,grace.okafor.065@example.com,CLS-05,English,2026-08-05,Student
+S066,Amara Haddad,amara.haddad.066@example.com,CLS-06,Mathematics,2026-08-01,Student
+S067,Victor Gupta,victor.gupta.067@example.com,CLS-07,Natural Sciences,2026-08-06,Student
+S068,Isla Costa,isla.costa.068@example.com,CLS-08,English,2026-08-06,Student
+S069,Uma Quintero,uma.quintero.069@example.com,CLS-09,Natural Sciences,2026-08-06,Student
+S070,Asha Dimitrov,asha.dimitrov.070@example.com,CLS-10,English,2026-08-03,Student
+S071,Sofia Ibarra,sofia.ibarra.071@example.com,CLS-01,Computer Science,2026-08-02,Student
+S072,Tariq Nakamura,tariq.nakamura.072@example.com,CLS-02,English,2026-08-06,Student
+S073,Noah Tanaka,noah.tanaka.073@example.com,CLS-03,Engineering,2026-08-02,Student
+S074,Mira Sato,mira.sato.074@example.com,CLS-04,Mathematics,2026-08-05,Student
+S075,Ben Whitfield,ben.whitfield.075@example.com,CLS-05,Natural Sciences,2026-08-01,Student
+S076,Quinn Rao,quinn.rao.076@example.com,CLS-06,Mathematics,2026-08-06,Student
+S077,Noah Costa,noah.costa.077@example.com,CLS-07,English,2026-08-06,Student
+S078,Victor Dimitrov,victor.dimitrov.078@example.com,CLS-08,English,2026-08-05,Student
+S079,Victor Nakamura,victor.nakamura.079@example.com,CLS-09,English,2026-08-07,Student
+S080,Rohan Eze,rohan.eze.080@example.com,CLS-10,Mathematics,2026-08-07,Student
+S081,Victor Mensah,victor.mensah.081@example.com,CLS-01,Mathematics,2026-08-05,Student
+S082,Mira Rao,mira.rao.082@example.com,CLS-02,Computer Science,2026-08-05,Student
+S083,Jamal Gupta,jamal.gupta.083@example.com,CLS-03,Natural Sciences,2026-08-06,Student
+S084,Olu Okafor,olu.okafor.084@example.com,CLS-04,Natural Sciences,2026-08-04,Student
+S085,Zane Yilmaz,zane.yilmaz.085@example.com,CLS-05,Mathematics,2026-08-02,Student
+S086,Jamal Quintero,jamal.quintero.086@example.com,CLS-06,Engineering,2026-08-06,Student
+S087,Chloe Zhou,chloe.zhou.087@example.com,CLS-07,Mathematics,2026-08-05,Student
+S088,Elena Alder,elena.alder.088@example.com,CLS-08,Computer Science,2026-08-04,Student
+S089,Priya Tanaka,priya.tanaka.089@example.com,CLS-09,Computer Science,2026-08-08,Student
+S090,Noah Ulrich,noah.ulrich.090@example.com,CLS-10,Engineering,2026-08-04,Student
+S091,Wen Whitfield,wen.whitfield.091@example.com,CLS-01,Natural Sciences,2026-08-08,Student
+S092,Mira Haddad,mira.haddad.092@example.com,CLS-02,Mathematics,2026-08-01,Student
+S093,Leila Zhou,leila.zhou.093@example.com,CLS-03,Computer Science,2026-08-07,Student
+S094,Hiro Fontaine,hiro.fontaine.094@example.com,CLS-04,Engineering,2026-08-08,Student
+S095,Ben Rao,ben.rao.095@example.com,CLS-05,Mathematics,2026-08-02,Student
+S096,Olu Eze,olu.eze.096@example.com,CLS-06,Natural Sciences,2026-08-06,Student
+S097,Yara Okafor,yara.okafor.097@example.com,CLS-07,Engineering,2026-08-07,Student
+S098,Olu Fontaine,olu.fontaine.098@example.com,CLS-08,Natural Sciences,2026-08-08,Student
+S099,Isla Zhou,isla.zhou.099@example.com,CLS-09,Mathematics,2026-08-05,Student
+S100,Yara Zhou,yara.zhou.100@example.com,CLS-10,Engineering,2026-08-08,Student
+S101,Uma Haddad,uma.haddad.101@example.com,CLS-01,English,2026-08-08,Student
+S102,Chloe Whitfield,chloe.whitfield.102@example.com,CLS-02,English,2026-08-04,Student
+S103,Isla Kowalski,isla.kowalski.103@example.com,CLS-03,English,2026-08-02,Student
+S104,Elena Eze,elena.eze.104@example.com,CLS-04,Mathematics,2026-08-07,Student
+S105,Wen Eze,wen.eze.105@example.com,CLS-05,Mathematics,2026-08-02,Student
+S106,Kavya Rao,kavya.rao.106@example.com,CLS-06,Natural Sciences,2026-08-07,Student
+S107,Ben Gupta,ben.gupta.107@example.com,CLS-07,Natural Sciences,2026-08-07,Student
+S108,Sofia Whitfield,sofia.whitfield.108@example.com,CLS-08,Computer Science,2026-08-07,Student
+S109,Priya Alder,priya.alder.109@example.com,CLS-09,English,2026-08-05,Student
+S110,Yara Mensah,yara.mensah.110@example.com,CLS-10,Natural Sciences,2026-08-04,Student
+S111,Priya Haddad,priya.haddad.111@example.com,CLS-01,English,2026-08-07,Student
+S112,Mira Kowalski,mira.kowalski.112@example.com,CLS-02,Natural Sciences,2026-08-03,Student
+S113,Amara Okafor,amara.okafor.113@example.com,CLS-03,Mathematics,2026-08-01,Student
+S114,Mateo Mensah,mateo.mensah.114@example.com,CLS-04,Engineering,2026-08-01,Student
+S115,Bruno Okafor,bruno.okafor.115@example.com,CLS-05,Mathematics,2026-08-01,Student
+S116,Isla Mensah,isla.mensah.116@example.com,CLS-06,English,2026-08-04,Student
+S117,Olu Kowalski,olu.kowalski.117@example.com,CLS-07,English,2026-08-07,Student
+S118,Amara Nakamura,amara.nakamura.118@example.com,CLS-08,English,2026-08-02,Student
+S119,Xavier Rao,xavier.rao.119@example.com,CLS-09,Computer Science,2026-08-06,Student
+S120,Hiro Ulrich,hiro.ulrich.120@example.com,CLS-10,Computer Science,2026-08-01,Student
+S121,Yara Alder,yara.alder.121@example.com,CLS-01,Mathematics,2026-08-04,Student
+S122,Amara Alder,amara.alder.122@example.com,CLS-02,Engineering,2026-08-03,Student
+S123,Hiro Eze,hiro.eze.123@example.com,CLS-03,Natural Sciences,2026-08-02,Student
+S124,Sofia Gupta,sofia.gupta.124@example.com,CLS-04,Natural Sciences,2026-08-05,Student
+S125,Yara Lindqvist,yara.lindqvist.125@example.com,CLS-05,Mathematics,2026-08-02,Student
+S126,Yara Fontaine,yara.fontaine.126@example.com,CLS-06,English,2026-08-02,Student
+S127,Sofia Alder,sofia.alder.127@example.com,CLS-07,English,2026-08-07,Student
+S128,Mira Whitfield,mira.whitfield.128@example.com,CLS-08,Mathematics,2026-08-02,Student
+S129,Amara Ulrich,amara.ulrich.129@example.com,CLS-09,Mathematics,2026-08-02,Student
+S130,Wen Zhou,wen.zhou.130@example.com,CLS-10,English,2026-08-02,Student
+S131,Zane Sato,zane.sato.131@example.com,CLS-01,Computer Science,2026-08-06,Student
+S132,Rohan Nakamura,rohan.nakamura.132@example.com,CLS-02,English,2026-08-02,Student
+S133,Quinn Ulrich,quinn.ulrich.133@example.com,CLS-03,English,2026-08-01,Student
+S134,Bruno Nakamura,bruno.nakamura.134@example.com,CLS-04,Natural Sciences,2026-08-02,Student
+S135,Noah Lindqvist,noah.lindqvist.135@example.com,CLS-05,Natural Sciences,2026-08-03,Student
+S136,Noah Fontaine,noah.fontaine.136@example.com,CLS-06,Engineering,2026-08-05,Student
+S137,Tariq Rao,tariq.rao.137@example.com,CLS-07,Natural Sciences,2026-08-08,Student
+S138,Noah Yilmaz,noah.yilmaz.138@example.com,CLS-08,Engineering,2026-08-05,Student
+S139,Kavya Haddad,kavya.haddad.139@example.com,CLS-09,Computer Science,2026-08-05,Student
+S140,Leila Okafor,leila.okafor.140@example.com,CLS-10,Mathematics,2026-08-08,Student
+S141,Kavya Alder,kavya.alder.141@example.com,CLS-01,Natural Sciences,2026-08-06,Student
+S142,Farid Petrov,farid.petrov.142@example.com,CLS-02,Mathematics,2026-08-06,Student
+S143,Zane Ibarra,zane.ibarra.143@example.com,CLS-03,English,2026-08-05,Student
+S144,Leila Tanaka,leila.tanaka.144@example.com,CLS-04,English,2026-08-01,Student
+S145,Quinn Gupta,quinn.gupta.145@example.com,CLS-05,Computer Science,2026-08-04,Student
+S146,Xavier Nakamura,xavier.nakamura.146@example.com,CLS-06,Natural Sciences,2026-08-04,Student
+S147,Wen Petrov,wen.petrov.147@example.com,CLS-07,Natural Sciences,2026-08-08,Student
+S148,Zane Alder,zane.alder.148@example.com,CLS-08,Computer Science,2026-08-05,Student
+S149,Hiro Mensah,hiro.mensah.149@example.com,CLS-09,Mathematics,2026-08-05,Student
+S150,Victor Sato,victor.sato.150@example.com,CLS-10,English,2026-08-08,Student
+S151,Rohan Quintero,rohan.quintero.151@example.com,CLS-01,English,2026-08-07,Student
+S152,Kavya Lindqvist,kavya.lindqvist.152@example.com,CLS-02,Natural Sciences,2026-08-05,Student
+S153,Jamal Ibarra,jamal.ibarra.153@example.com,CLS-03,Mathematics,2026-08-02,Student
+S154,Xavier Gupta,xavier.gupta.154@example.com,CLS-04,English,2026-08-02,Student
+S155,Yara Whitfield,yara.whitfield.155@example.com,CLS-05,Mathematics,2026-08-04,Student
+S156,Grace Yilmaz,grace.yilmaz.156@example.com,CLS-06,Natural Sciences,2026-08-05,Student
+S157,Xavier Sato,xavier.sato.157@example.com,CLS-07,Engineering,2026-08-05,Student
+S158,Dev Gupta,dev.gupta.158@example.com,CLS-08,English,2026-08-04,Student
+S159,Liam Fontaine,liam.fontaine.159@example.com,CLS-09,English,2026-08-01,Student
+S160,Wen Rao,wen.rao.160@example.com,CLS-10,Mathematics,2026-08-05,Student
+S161,Ben Bannerjee,ben.bannerjee.161@example.com,CLS-01,Engineering,2026-08-05,Student
+S162,Uma Zhou,uma.zhou.162@example.com,CLS-02,Natural Sciences,2026-08-02,Student
+S163,Bruno Alder,bruno.alder.163@example.com,CLS-03,Engineering,2026-08-05,Student
+S164,Priya Petrov,priya.petrov.164@example.com,CLS-04,Natural Sciences,2026-08-06,Student
+S165,Farid Bannerjee,farid.bannerjee.165@example.com,CLS-05,English,2026-08-08,Student
+S166,Mira Petrov,mira.petrov.166@example.com,CLS-06,Computer Science,2026-08-01,Student
+S167,Jamal Costa,jamal.costa.167@example.com,CLS-07,Mathematics,2026-08-02,Student
+S168,Rohan Zhou,rohan.zhou.168@example.com,CLS-08,Natural Sciences,2026-08-04,Student
+S169,Yara Quintero,yara.quintero.169@example.com,CLS-09,Natural Sciences,2026-08-08,Student
+S170,Jamal Sato,jamal.sato.170@example.com,CLS-10,Natural Sciences,2026-08-05,Student
+S171,Ben Tanaka,ben.tanaka.171@example.com,CLS-01,Computer Science,2026-08-04,Student
+S172,Uma Gupta,uma.gupta.172@example.com,CLS-02,English,2026-08-02,Student
+S173,Farid Haddad,farid.haddad.173@example.com,CLS-03,Mathematics,2026-08-02,Student
+S174,Farid Alder,farid.alder.174@example.com,CLS-04,Natural Sciences,2026-08-08,Student
+S175,Wen Tanaka,wen.tanaka.175@example.com,CLS-05,Natural Sciences,2026-08-05,Student
+S176,Ben Haddad,ben.haddad.176@example.com,CLS-06,English,2026-08-05,Student
+S177,Wen Okafor,wen.okafor.177@example.com,CLS-07,Computer Science,2026-08-04,Student
+S178,Zane Ulrich,zane.ulrich.178@example.com,CLS-08,Engineering,2026-08-04,Student
+S179,Noah Dimitrov,noah.dimitrov.179@example.com,CLS-09,Engineering,2026-08-04,Student
+S180,Uma Eze,uma.eze.180@example.com,CLS-10,English,2026-08-03,Student
+S181,Farid Jensen,farid.jensen.181@example.com,CLS-01,Engineering,2026-08-05,Student
+S182,Olu Dimitrov,olu.dimitrov.182@example.com,CLS-02,Natural Sciences,2026-08-05,Student
+S183,Wen Mensah,wen.mensah.183@example.com,CLS-03,English,2026-08-08,Student
+S184,Olu Costa,olu.costa.184@example.com,CLS-04,Engineering,2026-08-01,Student
+S185,Tariq Ibarra,tariq.ibarra.185@example.com,CLS-05,Computer Science,2026-08-02,Student
+S186,Hiro Varga,hiro.varga.186@example.com,CLS-06,Engineering,2026-08-01,Student
+S187,Yara Varga,yara.varga.187@example.com,CLS-07,English,2026-08-01,Student
+S188,Olu Ibarra,olu.ibarra.188@example.com,CLS-08,Mathematics,2026-08-07,Student
+S189,Uma Petrov,uma.petrov.189@example.com,CLS-09,Computer Science,2026-08-08,Student
+S190,Liam Nakamura,liam.nakamura.190@example.com,CLS-10,English,2026-08-06,Student
+S191,Bruno Fontaine,bruno.fontaine.191@example.com,CLS-01,English,2026-08-07,Student
+S192,Jamal Varga,jamal.varga.192@example.com,CLS-02,Natural Sciences,2026-08-01,Student
+S193,Kavya Ibarra,kavya.ibarra.193@example.com,CLS-03,English,2026-08-02,Student
+S194,Bruno Quintero,bruno.quintero.194@example.com,CLS-04,Computer Science,2026-08-08,Student
+S195,Noah Bannerjee,noah.bannerjee.195@example.com,CLS-05,Mathematics,2026-08-06,Student
+S196,Tariq Zhou,tariq.zhou.196@example.com,CLS-06,Natural Sciences,2026-08-08,Student
+S197,Yara Bannerjee,yara.bannerjee.197@example.com,CLS-07,Mathematics,2026-08-05,Student
+S198,Mateo Jensen,mateo.jensen.198@example.com,CLS-08,Natural Sciences,2026-08-08,Student
+S199,Dev Alder,dev.alder.199@example.com,CLS-09,Engineering,2026-08-04,Student
+S200,Wen Fontaine,wen.fontaine.200@example.com,CLS-10,English,2026-08-01,Student

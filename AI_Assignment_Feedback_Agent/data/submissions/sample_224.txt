@@ -1,0 +1,7 @@
+This essay examines natural language processing. The main question is how tokenisation and embeddings affect the results.
+
+tokenisation is the first idea to understand, because it sets the basic rules. People use it in different ways. A reader who has not seen tokenisation in practice may miss why embeddings matters.
+
+Building on this, context is the first idea to understand, because it sets the basic rules. For example, a small class exercise on embeddings showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding tokenisation improves work on natural language processing.

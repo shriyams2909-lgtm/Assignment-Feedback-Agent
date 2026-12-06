@@ -1,0 +1,7 @@
+This essay examines tries. The main question is how prefix search and nodes affect the results.
+
+A central idea is prefix search, which determines how the rest of the work proceeds. People use it in different ways. I first assumed prefix search was simple, but the details of nodes proved otherwise.
+
+Building on this, A central idea is memory use, which determines how the rest of the work proceeds. A worked example makes this concrete: applying prefix search to a sample case reveals why memory use matters.
+
+In conclusion, tries depends on prefix search, nodes and memory use, and each shapes the final result.

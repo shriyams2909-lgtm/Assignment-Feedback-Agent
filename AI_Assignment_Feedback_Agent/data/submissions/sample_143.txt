@@ -1,0 +1,7 @@
+This essay examines plant growth under light. The main question is how photosynthesis and light intensity affect the results.
+
+A central idea is photosynthesis, which determines how the rest of the work proceeds. There are many things to say about it. I first assumed photosynthesis was simple, but the details of light intensity proved otherwise.
+
+Building on this, chlorophyll is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying photosynthesis to a sample case reveals why chlorophyll matters.
+
+Overall, plant growth under light depends on photosynthesis, light intensity and chlorophyll, and each shapes the final result.

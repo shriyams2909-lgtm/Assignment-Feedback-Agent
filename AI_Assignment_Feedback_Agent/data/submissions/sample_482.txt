@@ -1,0 +1,7 @@
+In this piece I explore matrix multiplication. The main question is how dimensions and associativity affect the results.
+
+The concept of dimensions connects directly to associativity and to determinant. People use it in different ways. Small details, such as how associativity is measured, can change the conclusion entirely.
+
+Building on this, A central idea is determinant, which determines how the rest of the work proceeds. Consider a common scenario where associativity is ignored; the outcome is predictable and avoidable.
+
+To sum up, the evidence shows that understanding dimensions improves work on matrix multiplication.

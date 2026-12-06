@@ -1,0 +1,9 @@
+Acid-base titration matters because it shapes how people solve real problems. The main question is how indicators and endpoint affect the results.
+
+A central idea is indicators, which determines how the rest of the work proceeds. A worked example makes this concrete: applying indicators to a sample case reveals why neutralisation matters. Several colleagues disagreed about indicators, which made the analysis more useful.
+
+Moreover, neutralisation is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying indicators to a sample case reveals why neutralisation matters.
+
+Finally, A worked example makes this concrete: applying endpoint to a sample case reveals why indicators matters. This supports the argument that neutralisation is not optional.
+
+To sum up, the evidence shows that understanding indicators improves work on acid-base titration.

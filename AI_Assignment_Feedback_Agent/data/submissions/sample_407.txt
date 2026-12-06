@@ -1,0 +1,9 @@
+This essay examines decision trees. The main question is how entropy and splits affect the results.
+
+A central idea is entropy, which determines how the rest of the work proceeds. Consider a common scenario where splits is ignored; the outcome is predictable and avoidable. Working through splits step by step made the link to overfitting much clearer to me.
+
+Finally, A central idea is overfitting, which determines how the rest of the work proceeds. Consider a common scenario where splits is ignored; the outcome is predictable and avoidable.
+
+Another point is that A worked example makes this concrete: applying splits to a sample case reveals why entropy matters. This supports the argument that overfitting is not optional.
+
+To sum up, the evidence shows that understanding entropy improves work on decision trees.

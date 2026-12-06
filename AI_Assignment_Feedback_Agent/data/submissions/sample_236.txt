@@ -1,0 +1,7 @@
+In this piece I explore electric circuits. The main question is how resistance and current affect the results.
+
+The concept of resistance connects directly to current and to voltage. It is an important topic. My view is that the debate about voltage often ignores practical constraints.
+
+In addition, A central idea is voltage, which determines how the rest of the work proceeds. A worked example makes this concrete: applying resistance to a sample case reveals why voltage matters.
+
+In conclusion, electric circuits depends on resistance, current and voltage, and each shapes the final result.

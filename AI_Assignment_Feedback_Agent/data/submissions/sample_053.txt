@@ -1,0 +1,9 @@
+This essay examines dynamic arrays. The main question is how resizing and amortised cost affect the results.
+
+resizing is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying resizing to a sample case reveals why capacity matters. A reader who has not seen resizing in practice may miss why amortised cost matters.
+
+Moreover, capacity is the first idea to understand, because it sets the basic rules. Consider a common scenario where amortised cost is ignored; the outcome is predictable and avoidable.
+
+Finally, Consider a common scenario where capacity is ignored; the outcome is predictable and avoidable. This supports the argument that capacity is not optional.
+
+To sum up, the evidence shows that understanding resizing improves work on dynamic arrays.

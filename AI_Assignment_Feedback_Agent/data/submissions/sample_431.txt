@@ -1,0 +1,9 @@
+This essay examines acid-base titration. The main question is how indicators and endpoint affect the results.
+
+The concept of indicators connects directly to endpoint and to neutralisation. For example, a small class exercise on endpoint showed clear improvement after students revised their work. A reader who has not seen indicators in practice may miss why endpoint matters.
+
+Moreover, The concept of neutralisation connects directly to indicators and to endpoint. Consider a common scenario where endpoint is ignored; the outcome is predictable and avoidable.
+
+Finally, Consider a common scenario where neutralisation is ignored; the outcome is predictable and avoidable. This supports the argument that neutralisation is not optional.
+
+In conclusion, acid-base titration depends on indicators, endpoint and neutralisation, and each shapes the final result.

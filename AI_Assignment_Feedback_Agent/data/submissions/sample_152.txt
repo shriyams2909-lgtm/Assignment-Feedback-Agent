@@ -1,0 +1,7 @@
+Linear regression matters because it shapes how people solve real problems. The main question is how least squares and residuals affect the results.
+
+A central idea is least squares, which determines how the rest of the work proceeds. It is very useful in general. From my own experience, the most surprising part was how residuals changed the outcome.
+
+Another point is that A central idea is coefficients, which determines how the rest of the work proceeds. A worked example makes this concrete: applying least squares to a sample case reveals why coefficients matters.
+
+In conclusion, linear regression depends on least squares, residuals and coefficients, and each shapes the final result.

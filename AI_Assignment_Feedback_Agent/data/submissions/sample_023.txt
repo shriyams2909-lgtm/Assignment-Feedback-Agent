@@ -1,0 +1,9 @@
+In this piece I explore search algorithms. The main question is how heuristics and A-star affect the results.
+
+A central idea is heuristics, which determines how the rest of the work proceeds. For example, a small class exercise on A-star showed clear improvement after students revised their work. Working through A-star step by step made the link to admissibility much clearer to me.
+
+Moreover, The concept of admissibility connects directly to heuristics and to A-star. For example, a small class exercise on A-star showed clear improvement after students revised their work.
+
+Building on this, A worked example makes this concrete: applying A-star to a sample case reveals why heuristics matters. This supports the argument that admissibility is not optional.
+
+To sum up, the evidence shows that understanding heuristics improves work on search algorithms.

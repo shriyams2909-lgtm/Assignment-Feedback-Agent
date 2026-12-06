@@ -1,0 +1,7 @@
+User interface design matters because it shapes how people solve real problems. The main question is how usability and feedback affect the results.
+
+usability is the first idea to understand, because it sets the basic rules. It is an important topic. I first assumed usability was simple, but the details of feedback proved otherwise.
+
+Building on this, A central idea is accessibility, which determines how the rest of the work proceeds. A worked example makes this concrete: applying usability to a sample case reveals why accessibility matters.
+
+To sum up, the evidence shows that understanding usability improves work on user interface design.

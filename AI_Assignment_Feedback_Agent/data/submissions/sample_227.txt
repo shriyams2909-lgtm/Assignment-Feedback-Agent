@@ -1,0 +1,5 @@
+Decision trees matters because it shapes how people solve real problems.
+
+It is an important topic. People use it in different ways. entropy is one of the ideas.
+
+It is very useful in general. splits is also mentioned.

@@ -1,0 +1,7 @@
+Dynamic arrays matters because it shapes how people solve real problems. The main question is how resizing and amortised cost affect the results.
+
+resizing is the first idea to understand, because it sets the basic rules. People use it in different ways. From my own experience, the most surprising part was how amortised cost changed the outcome.
+
+Building on this, capacity is the first idea to understand, because it sets the basic rules. Consider a common scenario where amortised cost is ignored; the outcome is predictable and avoidable.
+
+In conclusion, dynamic arrays depends on resizing, amortised cost and capacity, and each shapes the final result.

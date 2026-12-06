@@ -1,0 +1,9 @@
+Thermal expansion matters because it shapes how people solve real problems. The main question is how material and temperature change affect the results.
+
+The concept of material connects directly to temperature change and to measurement error. A worked example makes this concrete: applying material to a sample case reveals why measurement error matters. My view is that the debate about measurement error often ignores practical constraints.
+
+In addition, measurement error is the first idea to understand, because it sets the basic rules. Consider a common scenario where temperature change is ignored; the outcome is predictable and avoidable.
+
+In addition, For example, a small class exercise on measurement error showed clear improvement after students revised their work. This supports the argument that measurement error is not optional.
+
+In conclusion, thermal expansion depends on material, temperature change and measurement error, and each shapes the final result.

@@ -1,0 +1,9 @@
+In this piece I explore disjoint sets. The main question is how union by rank and path compression affect the results.
+
+The concept of union by rank connects directly to path compression and to connectivity. Consider a common scenario where path compression is ignored; the outcome is predictable and avoidable. Working through path compression step by step made the link to connectivity much clearer to me.
+
+Another point is that connectivity is the first idea to understand, because it sets the basic rules. For example, a small class exercise on path compression showed clear improvement after students revised their work.
+
+Moreover, A worked example makes this concrete: applying path compression to a sample case reveals why union by rank matters. This supports the argument that connectivity is not optional.
+
+In conclusion, disjoint sets depends on union by rank, path compression and connectivity, and each shapes the final result.

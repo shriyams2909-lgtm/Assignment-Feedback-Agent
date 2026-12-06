@@ -1,0 +1,727 @@
+log_id,timestamp,user_id,role,action,submission_id,previous_status,new_status,details
+AUD_1aa5d54741eb,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=admin role=ADMIN
+AUD_d39b510e4a08,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher01 role=TEACHER
+AUD_832feaff6a1f,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher02 role=TEACHER
+AUD_33d15349abba,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher03 role=TEACHER
+AUD_481937f9c479,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher04 role=TEACHER
+AUD_d4e645d87951,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher05 role=TEACHER
+AUD_722394a6e334,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher06 role=TEACHER
+AUD_78a05b20aae4,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher07 role=TEACHER
+AUD_81c8fb96eda1,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher08 role=TEACHER
+AUD_5ebdc2166935,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher09 role=TEACHER
+AUD_8ddadb4f7dd3,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=teacher10 role=TEACHER
+AUD_3d70a3f12fe8,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=s001 role=STUDENT
+AUD_0237d2556970,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=s002 role=STUDENT
+AUD_4997dcd94d35,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=s003 role=STUDENT
+AUD_ab5cd330b088,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=s004 role=STUDENT
+AUD_04e2a73d7d82,2026-12-06T10:19:37+00:00,system,system,user_created,,,,username=s005 role=STUDENT
+AUD_3c36698b3a1b,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s006 role=STUDENT
+AUD_1fd9ff89f6f9,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s007 role=STUDENT
+AUD_61809ea45ae5,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s008 role=STUDENT
+AUD_690915c645e8,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s009 role=STUDENT
+AUD_776230f6a134,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s010 role=STUDENT
+AUD_3d674a892541,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s011 role=STUDENT
+AUD_9f861a38bb58,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s012 role=STUDENT
+AUD_7c2342805018,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s013 role=STUDENT
+AUD_940d2e7ce870,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s014 role=STUDENT
+AUD_468c068b88b9,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s015 role=STUDENT
+AUD_a02ae4836786,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s016 role=STUDENT
+AUD_eb8eed5b9bac,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s017 role=STUDENT
+AUD_68e138bd539e,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s018 role=STUDENT
+AUD_ab715b052d3f,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s019 role=STUDENT
+AUD_5ecdb892b5ca,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s020 role=STUDENT
+AUD_1bf6f12cf07e,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s021 role=STUDENT
+AUD_ddb89dd47bdf,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s022 role=STUDENT
+AUD_2243890b7874,2026-12-06T10:19:38+00:00,system,system,user_created,,,,username=s023 role=STUDENT
+AUD_964520469d5e,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s024 role=STUDENT
+AUD_348fd5cc4d9c,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s025 role=STUDENT
+AUD_59f3b0ad3621,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s026 role=STUDENT
+AUD_596a9bdc5ad2,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s027 role=STUDENT
+AUD_c6d730310c47,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s028 role=STUDENT
+AUD_624d0f1ff652,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s029 role=STUDENT
+AUD_383f326dd19c,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s030 role=STUDENT
+AUD_4b7d8d409417,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s031 role=STUDENT
+AUD_f7d4b23c3840,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s032 role=STUDENT
+AUD_e295f95838cf,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s033 role=STUDENT
+AUD_fbd606b28af2,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s034 role=STUDENT
+AUD_d9853208fb70,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s035 role=STUDENT
+AUD_d2579313d9a0,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s036 role=STUDENT
+AUD_9d1d74d56542,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s037 role=STUDENT
+AUD_d8b4fc81fd10,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s038 role=STUDENT
+AUD_188d3a76ccca,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s039 role=STUDENT
+AUD_50fd764b17d3,2026-12-06T10:19:39+00:00,system,system,user_created,,,,username=s040 role=STUDENT
+AUD_c8b233d59bd4,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s041 role=STUDENT
+AUD_08ab2288cba6,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s042 role=STUDENT
+AUD_0e4d7e78d466,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s043 role=STUDENT
+AUD_7d0dff49156b,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s044 role=STUDENT
+AUD_02f5dc42bc88,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s045 role=STUDENT
+AUD_2fcb147c3a98,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s046 role=STUDENT
+AUD_aca0dcf41a7f,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s047 role=STUDENT
+AUD_66f316d9cd32,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s048 role=STUDENT
+AUD_88cdf4d4f33f,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s049 role=STUDENT
+AUD_15300414d8a3,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s050 role=STUDENT
+AUD_50ee12624ff8,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s051 role=STUDENT
+AUD_bc901e723503,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s052 role=STUDENT
+AUD_d5f3aaf72246,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s053 role=STUDENT
+AUD_cdca30b536b3,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s054 role=STUDENT
+AUD_323d5e596b4b,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s055 role=STUDENT
+AUD_c67a7ee9fba6,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s056 role=STUDENT
+AUD_afd35594bb1d,2026-12-06T10:19:40+00:00,system,system,user_created,,,,username=s057 role=STUDENT
+AUD_32ab4f864521,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s058 role=STUDENT
+AUD_56331125febc,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s059 role=STUDENT
+AUD_56f5619e8a84,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s060 role=STUDENT
+AUD_e0febf8d7641,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s061 role=STUDENT
+AUD_f366caa54207,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s062 role=STUDENT
+AUD_080cefa8d965,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s063 role=STUDENT
+AUD_c8244ddabdb3,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s064 role=STUDENT
+AUD_e394c1be2e42,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s065 role=STUDENT
+AUD_c5f0cd018657,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s066 role=STUDENT
+AUD_1a141e8e64f9,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s067 role=STUDENT
+AUD_1ff09b0b7b7a,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s068 role=STUDENT
+AUD_6bb6cf6756cb,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s069 role=STUDENT
+AUD_ce26d79b84ff,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s070 role=STUDENT
+AUD_e8651d08bf4e,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s071 role=STUDENT
+AUD_1c2638311bc1,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s072 role=STUDENT
+AUD_402bdd75c100,2026-12-06T10:19:41+00:00,system,system,user_created,,,,username=s073 role=STUDENT
+AUD_858321a6c460,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s074 role=STUDENT
+AUD_d2e9aea3d1ed,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s075 role=STUDENT
+AUD_05ff86831df0,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s076 role=STUDENT
+AUD_d6679f0e26ca,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s077 role=STUDENT
+AUD_73bb57e128e2,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s078 role=STUDENT
+AUD_65a2aacf0cf1,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s079 role=STUDENT
+AUD_03dab9b26fe9,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s080 role=STUDENT
+AUD_00cdcd521fc8,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s081 role=STUDENT
+AUD_a61e07409921,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s082 role=STUDENT
+AUD_1f86038bf669,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s083 role=STUDENT
+AUD_9bb95376fa75,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s084 role=STUDENT
+AUD_99731e9269ad,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s085 role=STUDENT
+AUD_c8b598000d89,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s086 role=STUDENT
+AUD_03187fdba55b,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s087 role=STUDENT
+AUD_23bff8b03a1d,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s088 role=STUDENT
+AUD_f65c2b1d439f,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s089 role=STUDENT
+AUD_8075105560be,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s090 role=STUDENT
+AUD_403fb815d96d,2026-12-06T10:19:42+00:00,system,system,user_created,,,,username=s091 role=STUDENT
+AUD_054c9954a633,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s092 role=STUDENT
+AUD_787e2990ba03,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s093 role=STUDENT
+AUD_b4eea4757c4f,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s094 role=STUDENT
+AUD_734ae7e55eeb,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s095 role=STUDENT
+AUD_6dd7be4c008e,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s096 role=STUDENT
+AUD_b880962d111a,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s097 role=STUDENT
+AUD_fc059484d67c,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s098 role=STUDENT
+AUD_60f58ca6926f,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s099 role=STUDENT
+AUD_be0b721cf9a5,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s100 role=STUDENT
+AUD_08b0898d02f3,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s101 role=STUDENT
+AUD_7ad133734cbb,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s102 role=STUDENT
+AUD_a3fe5f82dddb,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s103 role=STUDENT
+AUD_725804389fff,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s104 role=STUDENT
+AUD_e50372d20b82,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s105 role=STUDENT
+AUD_aef1a579269b,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s106 role=STUDENT
+AUD_ff261193349a,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s107 role=STUDENT
+AUD_abaf789c5b5c,2026-12-06T10:19:43+00:00,system,system,user_created,,,,username=s108 role=STUDENT
+AUD_c9cf4b03db8d,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s109 role=STUDENT
+AUD_2655cc2e5fe1,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s110 role=STUDENT
+AUD_87e386dc20d5,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s111 role=STUDENT
+AUD_0f83f73a5e19,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s112 role=STUDENT
+AUD_58fd954b9b25,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s113 role=STUDENT
+AUD_e1cf6d13003c,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s114 role=STUDENT
+AUD_38ff3b5be25b,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s115 role=STUDENT
+AUD_6b77340bbf63,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s116 role=STUDENT
+AUD_9474c40982ff,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s117 role=STUDENT
+AUD_de4ca149a203,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s118 role=STUDENT
+AUD_a4e420173b06,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s119 role=STUDENT
+AUD_3221154bccc9,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s120 role=STUDENT
+AUD_f98a5f92c5d5,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s121 role=STUDENT
+AUD_d7e47e540c72,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s122 role=STUDENT
+AUD_b4d9658ab060,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s123 role=STUDENT
+AUD_807de9b26255,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s124 role=STUDENT
+AUD_c9cbcd8edcec,2026-12-06T10:19:44+00:00,system,system,user_created,,,,username=s125 role=STUDENT
+AUD_8ad3b3167c8e,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s126 role=STUDENT
+AUD_af210e8a78fe,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s127 role=STUDENT
+AUD_38232fcc1857,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s128 role=STUDENT
+AUD_3546df60ba4b,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s129 role=STUDENT
+AUD_ce06d06bcfe1,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s130 role=STUDENT
+AUD_b7ace1b40ecf,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s131 role=STUDENT
+AUD_a913dc09bd6f,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s132 role=STUDENT
+AUD_a67c37dff3ae,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s133 role=STUDENT
+AUD_20b9d77efe0e,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s134 role=STUDENT
+AUD_09a5e312a645,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s135 role=STUDENT
+AUD_41fc7f1714d3,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s136 role=STUDENT
+AUD_22609a8cd51d,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s137 role=STUDENT
+AUD_becb88ab4f7e,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s138 role=STUDENT
+AUD_f74ba09c9544,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s139 role=STUDENT
+AUD_3bca1d2af093,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s140 role=STUDENT
+AUD_273c1ff94cf2,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s141 role=STUDENT
+AUD_4f988ddfe455,2026-12-06T10:19:45+00:00,system,system,user_created,,,,username=s142 role=STUDENT
+AUD_0c1908d21638,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s143 role=STUDENT
+AUD_69a91be27cf5,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s144 role=STUDENT
+AUD_7ca2c3656b57,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s145 role=STUDENT
+AUD_89b53bee5bb4,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s146 role=STUDENT
+AUD_7b7d532cdbbb,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s147 role=STUDENT
+AUD_08bf6d2e7ebc,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s148 role=STUDENT
+AUD_2847f3aeed63,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s149 role=STUDENT
+AUD_a1aa3efe7aa0,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s150 role=STUDENT
+AUD_19cbb1619209,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s151 role=STUDENT
+AUD_e45771d0909d,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s152 role=STUDENT
+AUD_0daf6f4ce48f,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s153 role=STUDENT
+AUD_378a0db69613,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s154 role=STUDENT
+AUD_08779d31e2d5,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s155 role=STUDENT
+AUD_1c2d81c122ea,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s156 role=STUDENT
+AUD_ae1747a7f63d,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s157 role=STUDENT
+AUD_16d7539a7d38,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s158 role=STUDENT
+AUD_7aeaa5dc81ac,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s159 role=STUDENT
+AUD_e27a6f2f95d3,2026-12-06T10:19:46+00:00,system,system,user_created,,,,username=s160 role=STUDENT
+AUD_1490e1c9ce8f,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s161 role=STUDENT
+AUD_376f192dd9ca,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s162 role=STUDENT
+AUD_8ac1f1c1bf2d,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s163 role=STUDENT
+AUD_ad04e412d9b5,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s164 role=STUDENT
+AUD_d68d59930e6c,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s165 role=STUDENT
+AUD_ea4fbc63361e,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s166 role=STUDENT
+AUD_84b53a61435b,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s167 role=STUDENT
+AUD_96bf63b1b227,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s168 role=STUDENT
+AUD_c0d54a526746,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s169 role=STUDENT
+AUD_1acd9c351467,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s170 role=STUDENT
+AUD_9b37cc03a538,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s171 role=STUDENT
+AUD_04548dff8988,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s172 role=STUDENT
+AUD_b016ec4b9cca,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s173 role=STUDENT
+AUD_d871f1a3ad5d,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s174 role=STUDENT
+AUD_78ab93afe6cd,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s175 role=STUDENT
+AUD_f41a5933c726,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s176 role=STUDENT
+AUD_62afc0d63add,2026-12-06T10:19:47+00:00,system,system,user_created,,,,username=s177 role=STUDENT
+AUD_32ebe56d9c1e,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s178 role=STUDENT
+AUD_8cdcfed96b7a,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s179 role=STUDENT
+AUD_709670d73cb6,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s180 role=STUDENT
+AUD_98defb3a780b,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s181 role=STUDENT
+AUD_d5ede73b63fc,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s182 role=STUDENT
+AUD_8f37ed29a219,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s183 role=STUDENT
+AUD_b50cc25b7746,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s184 role=STUDENT
+AUD_65aeaafbb6fa,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s185 role=STUDENT
+AUD_26e2b0aa7783,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s186 role=STUDENT
+AUD_79a5ed813cb1,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s187 role=STUDENT
+AUD_c33af02befc9,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s188 role=STUDENT
+AUD_0db1de99c47f,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s189 role=STUDENT
+AUD_9565fc704c5e,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s190 role=STUDENT
+AUD_3ef5c68c1357,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s191 role=STUDENT
+AUD_4a61359a1899,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s192 role=STUDENT
+AUD_e8a02bab7b9c,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s193 role=STUDENT
+AUD_ecdf95f923d3,2026-12-06T10:19:48+00:00,system,system,user_created,,,,username=s194 role=STUDENT
+AUD_87f40933b586,2026-12-06T10:19:49+00:00,system,system,user_created,,,,username=s195 role=STUDENT
+AUD_1c576cc768b7,2026-12-06T10:19:49+00:00,system,system,user_created,,,,username=s196 role=STUDENT
+AUD_773a6b7dd0ca,2026-12-06T10:19:49+00:00,system,system,user_created,,,,username=s197 role=STUDENT
+AUD_d87dd804bae8,2026-12-06T10:19:49+00:00,system,system,user_created,,,,username=s198 role=STUDENT
+AUD_2b9211cdf1ca,2026-12-06T10:19:49+00:00,system,system,user_created,,,,username=s199 role=STUDENT
+AUD_16ad2b52ff1b,2026-12-06T10:19:49+00:00,system,system,user_created,,,,username=s200 role=STUDENT
+AUD_c6b3253cfdb6,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0001,pending,ai_graded,version=1 source=offline_simulated total=36.0
+AUD_afe9ee4e2cfd,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0002,pending,ai_graded,version=1 source=offline_simulated total=58.5
+AUD_cc0b579d2065,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0003,pending,ai_graded,version=1 source=offline_simulated total=74.5
+AUD_69ea39c0f328,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0004,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_cdc46188d618,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0005,pending,ai_graded,version=1 source=offline_simulated total=58.0
+AUD_907fe1dd5dac,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0006,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_3714375e6c55,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0007,pending,ai_graded,version=1 source=offline_simulated total=82.0
+AUD_dc25fd754d83,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0008,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_5064cd3ce7f5,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0009,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_10b1c57b55f3,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0010,pending,ai_graded,version=1 source=offline_simulated total=76.0
+AUD_b79b68c0aae5,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0011,pending,ai_graded,version=1 source=offline_simulated total=57.5
+AUD_a0b63714f5ab,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0012,pending,ai_graded,version=1 source=offline_simulated total=58.5
+AUD_4ff4b820c0a6,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0013,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_008ec73f7643,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0014,pending,ai_graded,version=1 source=offline_simulated total=17.0
+AUD_1f982612ced8,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0015,pending,ai_graded,version=1 source=offline_simulated total=62.5
+AUD_8938782e34d9,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0016,pending,ai_graded,version=1 source=offline_simulated total=81.5
+AUD_179b538e678a,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0017,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_275e6b847aee,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0018,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_dbd515fb19bd,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0019,pending,ai_graded,version=1 source=offline_simulated total=42.5
+AUD_0f460a8addc1,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0020,pending,ai_graded,version=1 source=offline_simulated total=72.5
+AUD_3f828ccc6255,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0021,pending,ai_graded,version=1 source=offline_simulated total=79.0
+AUD_3c2ae20023e5,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0022,pending,ai_graded,version=1 source=offline_simulated total=28.5
+AUD_ea59c9081160,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0023,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_197ebd65dd8f,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0024,pending,ai_graded,version=1 source=offline_simulated total=17.0
+AUD_122507b002a5,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0025,pending,ai_graded,version=1 source=offline_simulated total=81.5
+AUD_cc52f04902b0,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0026,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_ca16962eac9d,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0027,pending,ai_graded,version=1 source=offline_simulated total=31.5
+AUD_ae8e7c64b0c1,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0028,pending,ai_graded,version=1 source=offline_simulated total=12.5
+AUD_beb216ee57ab,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0029,pending,ai_graded,version=1 source=offline_simulated total=77.5
+AUD_c99bdc2d2d4f,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0030,pending,ai_graded,version=1 source=offline_simulated total=67.5
+AUD_cd761345efbf,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0031,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_c6aeab63f2ca,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0032,pending,ai_graded,version=1 source=offline_simulated total=9.0
+AUD_36395e05dbf1,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0033,pending,ai_graded,version=1 source=offline_simulated total=48.5
+AUD_d2626492863c,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0034,pending,ai_graded,version=1 source=offline_simulated total=65.0
+AUD_32a7458a7d05,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0035,pending,ai_graded,version=1 source=offline_simulated total=83.0
+AUD_42081d23ce1c,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0036,pending,ai_graded,version=1 source=offline_simulated total=39.0
+AUD_2e57cf4c2edb,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0037,pending,ai_graded,version=1 source=offline_simulated total=43.5
+AUD_5f1e3720cb34,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0038,pending,ai_graded,version=1 source=offline_simulated total=62.5
+AUD_b0780251b2f1,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0039,pending,ai_graded,version=1 source=offline_simulated total=54.0
+AUD_123d2870cbad,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0040,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_fe26b94c1c7a,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0041,pending,ai_graded,version=1 source=offline_simulated total=6.5
+AUD_3fe5047ba943,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0042,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_3252011de56b,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0043,pending,ai_graded,version=1 source=offline_simulated total=81.5
+AUD_994b8d369525,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0044,pending,ai_graded,version=1 source=offline_simulated total=60.0
+AUD_570d7efa4b45,2026-12-06T10:19:49+00:00,seed_script,system,ai_evaluated,SUB0045,pending,ai_graded,version=1 source=offline_simulated total=48.5
+AUD_ea6fcc8a1f7d,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0046,pending,ai_graded,version=1 source=offline_simulated total=28.5
+AUD_9ebd9e33dbc9,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0047,pending,ai_graded,version=1 source=offline_simulated total=68.5
+AUD_e152c323d10e,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0048,pending,ai_graded,version=1 source=offline_simulated total=70.0
+AUD_bd2c863e545a,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0049,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_e3d42c2ab7fc,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0050,pending,ai_graded,version=1 source=offline_simulated total=90.0
+AUD_02341627c79b,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0051,pending,ai_graded,version=1 source=offline_simulated total=39.5
+AUD_b767792fdf21,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0052,pending,ai_graded,version=1 source=offline_simulated total=43.5
+AUD_9b85928d51a8,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0053,pending,ai_graded,version=1 source=offline_simulated total=94.5
+AUD_8300c7feb3f3,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0054,pending,ai_graded,version=1 source=offline_simulated total=71.0
+AUD_aad9011bb4af,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0055,pending,ai_graded,version=1 source=offline_simulated total=88.0
+AUD_ab06aa3a3dc9,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0056,pending,ai_graded,version=1 source=offline_simulated total=90.0
+AUD_673a5de89ddb,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0057,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_19c3ce7cc375,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0058,pending,ai_graded,version=1 source=offline_simulated total=75.0
+AUD_655239c7f6ba,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0059,pending,ai_graded,version=1 source=offline_simulated total=63.0
+AUD_5d8a8fa4e666,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0060,pending,ai_graded,version=1 source=offline_simulated total=27.0
+AUD_991b8e0dc56c,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0061,pending,ai_graded,version=1 source=offline_simulated total=43.0
+AUD_10de10cad4f0,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0062,pending,ai_graded,version=1 source=offline_simulated total=41.5
+AUD_820bcfca56c1,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0063,pending,ai_graded,version=1 source=offline_simulated total=27.0
+AUD_d849782b9fd1,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0064,pending,ai_graded,version=1 source=offline_simulated total=12.0
+AUD_1a552ef3b6e1,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0065,pending,ai_graded,version=1 source=offline_simulated total=68.5
+AUD_8f1e03a557f5,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0066,pending,ai_graded,version=1 source=offline_simulated total=21.0
+AUD_e70ede5ebbb9,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0067,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_8d5447727c87,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0068,pending,ai_graded,version=1 source=offline_simulated total=35.0
+AUD_177590959dc9,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0069,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_7d59ef7ce0b0,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0070,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_9a3b021272ff,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0071,pending,ai_graded,version=1 source=offline_simulated total=12.0
+AUD_d57e6326e7a2,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0072,pending,ai_graded,version=1 source=offline_simulated total=65.0
+AUD_23045d60766d,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0073,pending,ai_graded,version=1 source=offline_simulated total=76.0
+AUD_67ed47bfbfea,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0074,pending,ai_graded,version=1 source=offline_simulated total=58.5
+AUD_8b382d4579eb,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0075,pending,ai_graded,version=1 source=offline_simulated total=17.5
+AUD_70e51f59681a,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0076,pending,ai_graded,version=1 source=offline_simulated total=20.0
+AUD_cf5d9b7310a8,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0077,pending,ai_graded,version=1 source=offline_simulated total=55.5
+AUD_f5eb9b81d74e,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0078,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_b57cbd3d562c,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0079,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_559ea4b17457,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0080,pending,ai_graded,version=1 source=offline_simulated total=35.0
+AUD_a35d2d32af49,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0081,pending,ai_graded,version=1 source=offline_simulated total=75.5
+AUD_a09f18e8f6c4,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0082,pending,ai_graded,version=1 source=offline_simulated total=35.0
+AUD_fcf86e88655c,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0083,pending,ai_graded,version=1 source=offline_simulated total=81.5
+AUD_11345e14493c,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0084,pending,ai_graded,version=1 source=offline_simulated total=31.5
+AUD_76494e39ba84,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0085,pending,ai_graded,version=1 source=offline_simulated total=36.0
+AUD_8f4e74297e6f,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0086,pending,ai_graded,version=1 source=offline_simulated total=78.0
+AUD_22ab2b04b46b,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0087,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_e47b8388e956,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0088,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_7377dc1bf84d,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0089,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_9b2b36c8fb78,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0090,pending,ai_graded,version=1 source=offline_simulated total=86.5
+AUD_889e98cedfac,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0091,pending,ai_graded,version=1 source=offline_simulated total=88.5
+AUD_86be047fe742,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0092,pending,ai_graded,version=1 source=offline_simulated total=55.5
+AUD_76c98538ac00,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0093,pending,ai_graded,version=1 source=offline_simulated total=14.0
+AUD_770238d746b4,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0094,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_2cecb0ccce79,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0095,pending,ai_graded,version=1 source=offline_simulated total=63.0
+AUD_c3e32db97db0,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0096,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_aae71952f85b,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0097,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_3fd248429dc4,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0098,pending,ai_graded,version=1 source=offline_simulated total=9.0
+AUD_ec17667be279,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0099,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_f05914279169,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0100,pending,ai_graded,version=1 source=offline_simulated total=76.5
+AUD_44e1f6af7316,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0101,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_74a265d71597,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0102,pending,ai_graded,version=1 source=offline_simulated total=38.5
+AUD_0430b464ed22,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0103,pending,ai_graded,version=1 source=offline_simulated total=14.0
+AUD_02d8c1075659,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0104,pending,ai_graded,version=1 source=offline_simulated total=83.0
+AUD_0ee7a6eca23b,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0105,pending,ai_graded,version=1 source=offline_simulated total=71.0
+AUD_5c7571c59846,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0106,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_278f7659f661,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0107,pending,ai_graded,version=1 source=offline_simulated total=63.5
+AUD_d706c5c69ad8,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0108,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_e4ccc2841690,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0109,pending,ai_graded,version=1 source=offline_simulated total=40.0
+AUD_8938dae493a6,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0110,pending,ai_graded,version=1 source=offline_simulated total=58.0
+AUD_5960742a39d8,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0111,pending,ai_graded,version=1 source=offline_simulated total=39.0
+AUD_6fb90ef110b6,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0112,pending,ai_graded,version=1 source=offline_simulated total=87.0
+AUD_d78efd5f4cb1,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0113,pending,ai_graded,version=1 source=offline_simulated total=96.0
+AUD_077ced610ef7,2026-12-06T10:19:50+00:00,seed_script,system,ai_evaluated,SUB0114,pending,ai_graded,version=1 source=offline_simulated total=8.5
+AUD_9f46ff1c79b6,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0115,pending,ai_graded,version=1 source=offline_simulated total=43.0
+AUD_70344aed62bf,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0116,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_fc4e12baa3fe,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0117,pending,ai_graded,version=1 source=offline_simulated total=71.5
+AUD_d634cfdfde94,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0118,pending,ai_graded,version=1 source=offline_simulated total=86.5
+AUD_9d8a35def85f,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0119,pending,ai_graded,version=1 source=offline_simulated total=25.0
+AUD_8e1cac243230,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0120,pending,ai_graded,version=1 source=offline_simulated total=39.5
+AUD_ffcd16770af8,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0121,pending,ai_graded,version=1 source=offline_simulated total=65.5
+AUD_58d1dfb59dce,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0122,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_53bc9efe296f,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0123,pending,ai_graded,version=1 source=offline_simulated total=47.0
+AUD_0cf0da97b472,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0124,pending,ai_graded,version=1 source=offline_simulated total=12.5
+AUD_0a9e377b2866,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0125,pending,ai_graded,version=1 source=offline_simulated total=50.0
+AUD_4cd1ce276eba,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0126,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_4c06948c3b8c,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0127,pending,ai_graded,version=1 source=offline_simulated total=80.0
+AUD_bf7f3e48b46f,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0128,pending,ai_graded,version=1 source=offline_simulated total=35.0
+AUD_1b1b084872f4,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0129,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_876fd4f27a08,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0130,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_402c14db744c,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0131,pending,ai_graded,version=1 source=offline_simulated total=6.5
+AUD_fbd1c9e0e875,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0132,pending,ai_graded,version=1 source=offline_simulated total=49.5
+AUD_e613bdc4fa34,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0133,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_4971ef72dae3,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0134,pending,ai_graded,version=1 source=offline_simulated total=68.5
+AUD_2580a3a149aa,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0135,pending,ai_graded,version=1 source=offline_simulated total=48.5
+AUD_611c7e0763f2,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0136,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_d6026116150d,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0137,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_9e87d8fc9c44,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0138,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_cdbf6a5afbe3,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0139,pending,ai_graded,version=1 source=offline_simulated total=12.5
+AUD_2a6ec47be9a6,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0140,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_6b483446e63e,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0141,pending,ai_graded,version=1 source=offline_simulated total=45.5
+AUD_31235ae7246f,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0142,pending,ai_graded,version=1 source=offline_simulated total=12.0
+AUD_3c914febaac9,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0143,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_31bf847c1528,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0144,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_65fc7ee9a551,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0145,pending,ai_graded,version=1 source=offline_simulated total=85.0
+AUD_4db4599ae963,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0146,pending,ai_graded,version=1 source=offline_simulated total=33.0
+AUD_64013d874221,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0147,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_54cf880c4228,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0148,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_5587d13899f3,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0149,pending,ai_graded,version=1 source=offline_simulated total=78.0
+AUD_395b3e3ea1c7,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0150,pending,ai_graded,version=1 source=offline_simulated total=74.5
+AUD_18b8c9c2c53b,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0151,pending,ai_graded,version=1 source=offline_simulated total=88.0
+AUD_a7d66683d070,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0152,pending,ai_graded,version=1 source=offline_simulated total=47.0
+AUD_ae1fe99887d9,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0153,pending,ai_graded,version=1 source=offline_simulated total=63.5
+AUD_cdf020b7887e,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0154,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_3f5c6f0b0e24,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0155,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_ebefaf6ed368,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0156,pending,ai_graded,version=1 source=offline_simulated total=67.5
+AUD_79c286a0e688,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0157,pending,ai_graded,version=1 source=offline_simulated total=43.0
+AUD_33839c7a54b4,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0158,pending,ai_graded,version=1 source=offline_simulated total=15.5
+AUD_3d1232766558,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0159,pending,ai_graded,version=1 source=offline_simulated total=38.5
+AUD_4054b2dd6bc4,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0160,pending,ai_graded,version=1 source=offline_simulated total=85.0
+AUD_3e5e68570261,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0161,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_38ac06ec9ed6,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0162,pending,ai_graded,version=1 source=offline_simulated total=54.5
+AUD_5df3b32dbe09,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0163,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_9c39f9f6b70a,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0164,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_0d67d3b6cc03,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0165,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_665387bce167,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0166,pending,ai_graded,version=1 source=offline_simulated total=75.5
+AUD_782f4507095b,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0167,pending,ai_graded,version=1 source=offline_simulated total=51.0
+AUD_7f5e5eb152fd,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0168,pending,ai_graded,version=1 source=offline_simulated total=21.0
+AUD_a22a32708af5,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0169,pending,ai_graded,version=1 source=offline_simulated total=43.0
+AUD_164a12c4591c,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0170,pending,ai_graded,version=1 source=offline_simulated total=14.5
+AUD_e9d4938f11c4,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0171,pending,ai_graded,version=1 source=offline_simulated total=31.5
+AUD_110c64979475,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0172,pending,ai_graded,version=1 source=offline_simulated total=39.0
+AUD_d86a43c85f76,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0173,pending,ai_graded,version=1 source=offline_simulated total=63.5
+AUD_ce548f051550,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0174,pending,ai_graded,version=1 source=offline_simulated total=39.5
+AUD_8069dd906697,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0175,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_b32b2b2f2b25,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0176,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_8961ae720ba3,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0177,pending,ai_graded,version=1 source=offline_simulated total=18.0
+AUD_efc8c65aa39f,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0178,pending,ai_graded,version=1 source=offline_simulated total=65.0
+AUD_4f38e330dcf7,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0179,pending,ai_graded,version=1 source=offline_simulated total=66.5
+AUD_b056d03fd82d,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0180,pending,ai_graded,version=1 source=offline_simulated total=86.0
+AUD_7fed85be0b1d,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0181,pending,ai_graded,version=1 source=offline_simulated total=87.0
+AUD_545f1c64bbb4,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0182,pending,ai_graded,version=1 source=offline_simulated total=72.0
+AUD_7929968ff047,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0183,pending,ai_graded,version=1 source=offline_simulated total=33.0
+AUD_dd6ff424bf3c,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0184,pending,ai_graded,version=1 source=offline_simulated total=12.0
+AUD_39ca628f2372,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0185,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_5712d7426a78,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0186,pending,ai_graded,version=1 source=offline_simulated total=21.5
+AUD_cd617d094a8d,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0187,pending,ai_graded,version=1 source=offline_simulated total=63.0
+AUD_22c77f63f16d,2026-12-06T10:19:51+00:00,seed_script,system,ai_evaluated,SUB0188,pending,ai_graded,version=1 source=offline_simulated total=15.5
+AUD_9d7eed5867dc,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0189,pending,ai_graded,version=1 source=offline_simulated total=21.0
+AUD_c800cf61bb10,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0190,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_08e714577214,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0191,pending,ai_graded,version=1 source=offline_simulated total=8.5
+AUD_af2ac118e68b,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0192,pending,ai_graded,version=1 source=offline_simulated total=20.0
+AUD_05a0d640abc9,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0193,pending,ai_graded,version=1 source=offline_simulated total=88.5
+AUD_9e839b4759ec,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0194,pending,ai_graded,version=1 source=offline_simulated total=63.5
+AUD_b5d4fd7e12f0,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0195,pending,ai_graded,version=1 source=offline_simulated total=96.0
+AUD_d4ee4f700e8b,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0196,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_391c059016cc,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0197,pending,ai_graded,version=1 source=offline_simulated total=90.0
+AUD_c9e46e6b4699,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0198,pending,ai_graded,version=1 source=offline_simulated total=74.5
+AUD_be6b399f011a,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0199,pending,ai_graded,version=1 source=offline_simulated total=16.0
+AUD_49a0a87494f2,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0200,pending,ai_graded,version=1 source=offline_simulated total=64.0
+AUD_028eef42b8b3,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0201,pending,ai_graded,version=1 source=offline_simulated total=31.5
+AUD_47c0a7a8c289,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0202,pending,ai_graded,version=1 source=offline_simulated total=62.5
+AUD_0de843ef83a7,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0203,pending,ai_graded,version=1 source=offline_simulated total=34.0
+AUD_2e3dc4b8d100,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0204,pending,ai_graded,version=1 source=offline_simulated total=65.0
+AUD_14234e264d8b,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0205,pending,ai_graded,version=1 source=offline_simulated total=45.0
+AUD_38b4c9731b87,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0206,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_abe6c723824c,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0207,pending,ai_graded,version=1 source=offline_simulated total=64.5
+AUD_376e160a3a7d,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0208,pending,ai_graded,version=1 source=offline_simulated total=43.0
+AUD_ceedb703d8dd,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0209,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_5a3fa2c14b3b,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0210,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_1b348634ff0e,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0211,pending,ai_graded,version=1 source=offline_simulated total=35.0
+AUD_5d6ad80fc667,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0212,pending,ai_graded,version=1 source=offline_simulated total=78.0
+AUD_dc044a0745ce,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0213,pending,ai_graded,version=1 source=offline_simulated total=13.0
+AUD_50f976f0766d,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0214,pending,ai_graded,version=1 source=offline_simulated total=51.0
+AUD_1e778ffa3447,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0215,pending,ai_graded,version=1 source=offline_simulated total=14.5
+AUD_c39c15f8125e,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0216,pending,ai_graded,version=1 source=offline_simulated total=58.5
+AUD_013a6314f9d5,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0217,pending,ai_graded,version=1 source=offline_simulated total=85.5
+AUD_50c2851d29ef,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0218,pending,ai_graded,version=1 source=offline_simulated total=48.5
+AUD_0e89133c2722,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0219,pending,ai_graded,version=1 source=offline_simulated total=22.5
+AUD_9f59d22b837e,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0220,pending,ai_graded,version=1 source=offline_simulated total=43.0
+AUD_37295f2c05ba,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0221,pending,ai_graded,version=1 source=offline_simulated total=59.5
+AUD_a8464a339d93,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0222,pending,ai_graded,version=1 source=offline_simulated total=56.0
+AUD_8918ad6eab34,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0223,pending,ai_graded,version=1 source=offline_simulated total=45.0
+AUD_b3390e31e685,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0224,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_bb63e5c22966,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0225,pending,ai_graded,version=1 source=offline_simulated total=31.5
+AUD_ac4a7d0eb738,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0226,pending,ai_graded,version=1 source=offline_simulated total=10.0
+AUD_cea13eb5c1e7,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0227,pending,ai_graded,version=1 source=offline_simulated total=14.0
+AUD_1b8824061a7c,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0228,pending,ai_graded,version=1 source=offline_simulated total=21.0
+AUD_fd4ab50f3717,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0229,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_a9d461e2b01f,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0230,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_475b8227ffae,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0231,pending,ai_graded,version=1 source=offline_simulated total=76.0
+AUD_4971fe1a7242,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0232,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_98dd26ddf556,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0233,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_b16f2d24ce58,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0234,pending,ai_graded,version=1 source=offline_simulated total=14.5
+AUD_6230f7fbd629,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0235,pending,ai_graded,version=1 source=offline_simulated total=12.5
+AUD_30ada531af54,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0236,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_53e86d8a78e1,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0237,pending,ai_graded,version=1 source=offline_simulated total=66.0
+AUD_199aa3cfe718,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0238,pending,ai_graded,version=1 source=offline_simulated total=15.5
+AUD_a7ad4ce83f0e,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0239,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_bc5638ca01bd,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0240,pending,ai_graded,version=1 source=offline_simulated total=74.5
+AUD_b8f518528813,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0241,pending,ai_graded,version=1 source=offline_simulated total=66.5
+AUD_8f424e7d023a,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0242,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_ef617018a3d6,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0243,pending,ai_graded,version=1 source=offline_simulated total=12.5
+AUD_3b0e750d4f8f,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0244,pending,ai_graded,version=1 source=offline_simulated total=34.0
+AUD_d853fe1c1d5b,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0245,pending,ai_graded,version=1 source=offline_simulated total=7.5
+AUD_f968d86f987f,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0246,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_12a123246892,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0247,pending,ai_graded,version=1 source=offline_simulated total=22.5
+AUD_5c4e658d81f2,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0248,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_43d4e3c460f3,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0249,pending,ai_graded,version=1 source=offline_simulated total=16.0
+AUD_2c37b24f5210,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0250,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_58e28fc36afd,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0251,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_8651f4f4a6fb,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0252,pending,ai_graded,version=1 source=offline_simulated total=86.5
+AUD_8dcbc4ea3064,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0253,pending,ai_graded,version=1 source=offline_simulated total=13.0
+AUD_d8e70ee675ab,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0254,pending,ai_graded,version=1 source=offline_simulated total=76.0
+AUD_cc309e21cba0,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0255,pending,ai_graded,version=1 source=offline_simulated total=16.0
+AUD_2c14228dc33f,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0256,pending,ai_graded,version=1 source=offline_simulated total=87.0
+AUD_6ff0652bd953,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0257,pending,ai_graded,version=1 source=offline_simulated total=53.5
+AUD_56c9f2177ccf,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0258,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_f57ae4f51260,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0259,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_b410898de538,2026-12-06T10:19:52+00:00,seed_script,system,ai_evaluated,SUB0260,pending,ai_graded,version=1 source=offline_simulated total=64.0
+AUD_29d097309ac5,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0261,pending,ai_graded,version=1 source=offline_simulated total=26.0
+AUD_8e5d1d2dadb5,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0262,pending,ai_graded,version=1 source=offline_simulated total=72.5
+AUD_753305882744,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0263,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_db2e6e197eb2,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0264,pending,ai_graded,version=1 source=offline_simulated total=22.0
+AUD_d7903dc04af0,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0265,pending,ai_graded,version=1 source=offline_simulated total=36.0
+AUD_0be73ffae2ab,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0266,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_d141b995fd8d,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0267,pending,ai_graded,version=1 source=offline_simulated total=75.5
+AUD_8c2e912511b3,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0268,pending,ai_graded,version=1 source=offline_simulated total=15.0
+AUD_e9ab36d16e89,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0269,pending,ai_graded,version=1 source=offline_simulated total=73.5
+AUD_ddd22b174b44,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0270,pending,ai_graded,version=1 source=offline_simulated total=83.5
+AUD_20fdebec7d46,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0271,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_e594d98aaf7b,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0272,pending,ai_graded,version=1 source=offline_simulated total=41.5
+AUD_423b1400925d,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0273,pending,ai_graded,version=1 source=offline_simulated total=17.5
+AUD_282178feaa33,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0274,pending,ai_graded,version=1 source=offline_simulated total=40.0
+AUD_fa2e4c4339b2,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0275,pending,ai_graded,version=1 source=offline_simulated total=14.0
+AUD_564630b3e74b,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0276,pending,ai_graded,version=1 source=offline_simulated total=71.0
+AUD_89896a5a1706,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0277,pending,ai_graded,version=1 source=offline_simulated total=25.0
+AUD_eed695e1a512,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0278,pending,ai_graded,version=1 source=offline_simulated total=63.5
+AUD_3982a6beb2b1,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0279,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_14f66310a8f4,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0280,pending,ai_graded,version=1 source=offline_simulated total=36.5
+AUD_09a09084ca17,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0281,pending,ai_graded,version=1 source=offline_simulated total=64.0
+AUD_802f71672e92,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0282,pending,ai_graded,version=1 source=offline_simulated total=59.5
+AUD_3d64746277b9,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0283,pending,ai_graded,version=1 source=offline_simulated total=88.5
+AUD_2ddb0ceb192a,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0284,pending,ai_graded,version=1 source=offline_simulated total=15.5
+AUD_ad202e94881e,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0285,pending,ai_graded,version=1 source=offline_simulated total=62.0
+AUD_72de8480d4c1,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0286,pending,ai_graded,version=1 source=offline_simulated total=17.0
+AUD_7473b115f86b,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0287,pending,ai_graded,version=1 source=offline_simulated total=64.0
+AUD_95e7f7a64681,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0288,pending,ai_graded,version=1 source=offline_simulated total=39.5
+AUD_e60def93077c,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0289,pending,ai_graded,version=1 source=offline_simulated total=40.0
+AUD_e98be20209ce,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0290,pending,ai_graded,version=1 source=offline_simulated total=83.5
+AUD_219686606063,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0291,pending,ai_graded,version=1 source=offline_simulated total=69.0
+AUD_69bae8fb948f,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0292,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_468a29e8feb9,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0293,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_f0f781b2bcd2,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0294,pending,ai_graded,version=1 source=offline_simulated total=39.5
+AUD_5b8111a53a6c,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0295,pending,ai_graded,version=1 source=offline_simulated total=42.5
+AUD_016ee2b91ba0,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0296,pending,ai_graded,version=1 source=offline_simulated total=41.5
+AUD_4f3dfd0f8a3d,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0297,pending,ai_graded,version=1 source=offline_simulated total=64.5
+AUD_7b8b519b2cdc,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0298,pending,ai_graded,version=1 source=offline_simulated total=72.5
+AUD_c3007241c96f,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0299,pending,ai_graded,version=1 source=offline_simulated total=60.0
+AUD_ccb79ab3e135,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0300,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_4c4932baa140,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0301,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_59f61d28a332,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0302,pending,ai_graded,version=1 source=offline_simulated total=13.0
+AUD_d60126a1c58c,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0303,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_83f2cef3da44,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0304,pending,ai_graded,version=1 source=offline_simulated total=34.5
+AUD_bedf9e6d4025,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0305,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_31e4a4ac557c,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0306,pending,ai_graded,version=1 source=offline_simulated total=75.5
+AUD_b402a65840ac,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0307,pending,ai_graded,version=1 source=offline_simulated total=12.0
+AUD_4c5b06f672f1,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0308,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_60d90bd96c6d,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0309,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_b3a4b10c378c,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0310,pending,ai_graded,version=1 source=offline_simulated total=16.0
+AUD_d95613674592,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0311,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_3bb01b46ce74,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0312,pending,ai_graded,version=1 source=offline_simulated total=58.0
+AUD_f21d042ba432,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0313,pending,ai_graded,version=1 source=offline_simulated total=88.0
+AUD_be25e14421e7,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0314,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_11011ff01d41,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0315,pending,ai_graded,version=1 source=offline_simulated total=6.5
+AUD_d6ddaeb6c51e,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0316,pending,ai_graded,version=1 source=offline_simulated total=87.0
+AUD_3f024063c9df,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0317,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_f5f816e5d983,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0318,pending,ai_graded,version=1 source=offline_simulated total=26.0
+AUD_f57d02862956,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0319,pending,ai_graded,version=1 source=offline_simulated total=75.0
+AUD_0563f8c2434c,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0320,pending,ai_graded,version=1 source=offline_simulated total=85.5
+AUD_c86462fdc361,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0321,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_b4a6c0117a2e,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0322,pending,ai_graded,version=1 source=offline_simulated total=85.5
+AUD_f88cf8c9a017,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0323,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_65614c3239e0,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0324,pending,ai_graded,version=1 source=offline_simulated total=11.0
+AUD_8018ec491f4a,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0325,pending,ai_graded,version=1 source=offline_simulated total=84.5
+AUD_936a809aaf6a,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0326,pending,ai_graded,version=1 source=offline_simulated total=89.5
+AUD_6b6a2a0014d5,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0327,pending,ai_graded,version=1 source=offline_simulated total=14.5
+AUD_c3a3b0f0d324,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0328,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_595243e7be96,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0329,pending,ai_graded,version=1 source=offline_simulated total=90.0
+AUD_411b96874eb9,2026-12-06T10:19:53+00:00,seed_script,system,ai_evaluated,SUB0330,pending,ai_graded,version=1 source=offline_simulated total=13.5
+AUD_24db4945c740,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0331,pending,ai_graded,version=1 source=offline_simulated total=70.5
+AUD_f3fb3c86099e,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0332,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_a2a480a45a05,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0333,pending,ai_graded,version=1 source=offline_simulated total=39.5
+AUD_5de978f21fa5,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0334,pending,ai_graded,version=1 source=offline_simulated total=25.0
+AUD_47e32a40048c,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0335,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_a366a1b4b410,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0336,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_5b237b26fdf6,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0337,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_97255ae2e05a,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0338,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_c13f5945359d,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0339,pending,ai_graded,version=1 source=offline_simulated total=22.0
+AUD_9a387c690fd4,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0340,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_7822314b9d04,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0341,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_0eb20f3a3f4c,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0342,pending,ai_graded,version=1 source=offline_simulated total=69.5
+AUD_e4bc72aff401,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0343,pending,ai_graded,version=1 source=offline_simulated total=87.0
+AUD_85f21115bc83,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0344,pending,ai_graded,version=1 source=offline_simulated total=14.0
+AUD_e01d4ae5a3fa,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0345,pending,ai_graded,version=1 source=offline_simulated total=79.5
+AUD_0871e42d170d,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0346,pending,ai_graded,version=1 source=offline_simulated total=28.5
+AUD_5f68410b86a4,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0347,pending,ai_graded,version=1 source=offline_simulated total=16.5
+AUD_b3048570ab01,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0348,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_8454f5cc83f9,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0349,pending,ai_graded,version=1 source=offline_simulated total=75.0
+AUD_0483e74b1660,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0350,pending,ai_graded,version=1 source=offline_simulated total=18.0
+AUD_0553e6dbdba6,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0351,pending,ai_graded,version=1 source=offline_simulated total=86.0
+AUD_2c9afb7ce5f5,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0352,pending,ai_graded,version=1 source=offline_simulated total=82.0
+AUD_e03cbb2ec150,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0353,pending,ai_graded,version=1 source=offline_simulated total=68.5
+AUD_3a7e49a5e400,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0354,pending,ai_graded,version=1 source=offline_simulated total=65.5
+AUD_cb13aa50bd12,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0355,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_2e66eaf52155,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0356,pending,ai_graded,version=1 source=offline_simulated total=89.5
+AUD_5ba2214becc2,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0357,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_dd4ce28f0149,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0358,pending,ai_graded,version=1 source=offline_simulated total=88.0
+AUD_3b04f863d866,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0359,pending,ai_graded,version=1 source=offline_simulated total=8.5
+AUD_50aa1ab0c2ca,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0360,pending,ai_graded,version=1 source=offline_simulated total=79.0
+AUD_c716025c9c97,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0361,pending,ai_graded,version=1 source=offline_simulated total=86.5
+AUD_2fdc1282b815,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0362,pending,ai_graded,version=1 source=offline_simulated total=13.0
+AUD_7efe20a7fee3,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0363,pending,ai_graded,version=1 source=offline_simulated total=79.0
+AUD_fa593f0142e1,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0364,pending,ai_graded,version=1 source=offline_simulated total=84.0
+AUD_3df85a15b561,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0365,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_7cae989556d5,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0366,pending,ai_graded,version=1 source=offline_simulated total=64.5
+AUD_1934a5e4afd9,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0367,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_80e02fd41fe9,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0368,pending,ai_graded,version=1 source=offline_simulated total=32.5
+AUD_168b03145906,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0369,pending,ai_graded,version=1 source=offline_simulated total=17.5
+AUD_9e672da7c180,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0370,pending,ai_graded,version=1 source=offline_simulated total=31.5
+AUD_e0a5e28c3633,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0371,pending,ai_graded,version=1 source=offline_simulated total=48.0
+AUD_465ba5a30475,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0372,pending,ai_graded,version=1 source=offline_simulated total=10.0
+AUD_75e61dcaeb1a,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0373,pending,ai_graded,version=1 source=offline_simulated total=15.0
+AUD_17003be3ac53,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0374,pending,ai_graded,version=1 source=offline_simulated total=11.0
+AUD_1c46ac5f6f59,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0375,pending,ai_graded,version=1 source=offline_simulated total=33.0
+AUD_93578f8eb096,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0376,pending,ai_graded,version=1 source=offline_simulated total=72.5
+AUD_8efa1ead39ee,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0377,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_b352099a6efb,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0378,pending,ai_graded,version=1 source=offline_simulated total=31.5
+AUD_7fe1ef831c28,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0379,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_a0d6bb5f3ae7,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0380,pending,ai_graded,version=1 source=offline_simulated total=68.5
+AUD_a46f238cf4fd,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0381,pending,ai_graded,version=1 source=offline_simulated total=86.0
+AUD_37f1d26ab758,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0382,pending,ai_graded,version=1 source=offline_simulated total=11.5
+AUD_b5d66d1e37b8,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0383,pending,ai_graded,version=1 source=offline_simulated total=33.0
+AUD_f26abef6e974,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0384,pending,ai_graded,version=1 source=offline_simulated total=38.5
+AUD_877813a056c7,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0385,pending,ai_graded,version=1 source=offline_simulated total=71.5
+AUD_3ee420670787,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0386,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_6e718dd043f6,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0387,pending,ai_graded,version=1 source=offline_simulated total=83.5
+AUD_4a1defcba27d,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0388,pending,ai_graded,version=1 source=offline_simulated total=81.5
+AUD_8f91b456baf2,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0389,pending,ai_graded,version=1 source=offline_simulated total=78.0
+AUD_502711c6ed8b,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0390,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_df9cb56b225f,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0391,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_23f797239cef,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0392,pending,ai_graded,version=1 source=offline_simulated total=8.5
+AUD_3a582c1c09a7,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0393,pending,ai_graded,version=1 source=offline_simulated total=58.5
+AUD_538c37102d8d,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0394,pending,ai_graded,version=1 source=offline_simulated total=75.0
+AUD_230f5fc70760,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0395,pending,ai_graded,version=1 source=offline_simulated total=63.0
+AUD_dc9d29418e75,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0396,pending,ai_graded,version=1 source=offline_simulated total=86.0
+AUD_247f7a14cb49,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0397,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_dddc4cc6777a,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0398,pending,ai_graded,version=1 source=offline_simulated total=17.5
+AUD_b83d47b77513,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0399,pending,ai_graded,version=1 source=offline_simulated total=41.5
+AUD_c56518a05d70,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0400,pending,ai_graded,version=1 source=offline_simulated total=88.0
+AUD_91850dd2289a,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0401,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_bf62b0679afd,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0402,pending,ai_graded,version=1 source=offline_simulated total=62.0
+AUD_c05b5c4f8f0d,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0403,pending,ai_graded,version=1 source=offline_simulated total=9.0
+AUD_836a03540354,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0404,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_d28551c241f3,2026-12-06T10:19:54+00:00,seed_script,system,ai_evaluated,SUB0405,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_046dce5ceaed,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0406,pending,ai_graded,version=1 source=offline_simulated total=23.5
+AUD_ac2770cb5cf5,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0407,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_858cb4dfc898,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0408,pending,ai_graded,version=1 source=offline_simulated total=22.5
+AUD_2a246d4a8da7,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0409,pending,ai_graded,version=1 source=offline_simulated total=28.0
+AUD_829247f80802,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0410,pending,ai_graded,version=1 source=offline_simulated total=42.0
+AUD_5ff0f3830184,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0411,pending,ai_graded,version=1 source=offline_simulated total=51.0
+AUD_9fe1daef9b4a,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0412,pending,ai_graded,version=1 source=offline_simulated total=65.0
+AUD_03e1e2d962f8,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0413,pending,ai_graded,version=1 source=offline_simulated total=12.0
+AUD_ecedee62da5f,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0414,pending,ai_graded,version=1 source=offline_simulated total=18.5
+AUD_b05b3eec7b2c,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0415,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_e3d1a40a953f,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0416,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_03e5c5baf689,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0417,pending,ai_graded,version=1 source=offline_simulated total=71.5
+AUD_705e18a94a88,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0418,pending,ai_graded,version=1 source=offline_simulated total=87.0
+AUD_7a5cac0c7e98,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0419,pending,ai_graded,version=1 source=offline_simulated total=85.5
+AUD_3895b1e230ee,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0420,pending,ai_graded,version=1 source=offline_simulated total=21.0
+AUD_74f08930f40c,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0421,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_c1871d25d545,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0422,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_6eaeb95c9b51,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0423,pending,ai_graded,version=1 source=offline_simulated total=95.0
+AUD_307821f9c356,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0424,pending,ai_graded,version=1 source=offline_simulated total=72.0
+AUD_b6da7c941c3e,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0425,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_537c95fa568d,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0426,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_0c32f2e20ac2,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0427,pending,ai_graded,version=1 source=offline_simulated total=12.5
+AUD_cc5929550a6f,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0428,pending,ai_graded,version=1 source=offline_simulated total=58.0
+AUD_d495486900fa,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0429,pending,ai_graded,version=1 source=offline_simulated total=55.5
+AUD_dd7625fa9221,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0430,pending,ai_graded,version=1 source=offline_simulated total=36.0
+AUD_5c1a598b2f54,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0431,pending,ai_graded,version=1 source=offline_simulated total=40.0
+AUD_43558691dac9,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0432,pending,ai_graded,version=1 source=offline_simulated total=86.5
+AUD_3893825cb9b4,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0433,pending,ai_graded,version=1 source=offline_simulated total=71.5
+AUD_cb3d1ec8e772,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0434,pending,ai_graded,version=1 source=offline_simulated total=90.5
+AUD_cd83d4e96325,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0435,pending,ai_graded,version=1 source=offline_simulated total=41.0
+AUD_9b8b86bec0a3,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0436,pending,ai_graded,version=1 source=offline_simulated total=36.0
+AUD_791bd09c070a,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0437,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_8f1c4cbc5ddf,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0438,pending,ai_graded,version=1 source=offline_simulated total=38.5
+AUD_53e8e46a1f51,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0439,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_a01eeb4c3336,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0440,pending,ai_graded,version=1 source=offline_simulated total=78.0
+AUD_9af94c4f31af,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0441,pending,ai_graded,version=1 source=offline_simulated total=69.5
+AUD_9d4f62d60a73,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0442,pending,ai_graded,version=1 source=offline_simulated total=36.5
+AUD_655084cfbd21,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0443,pending,ai_graded,version=1 source=offline_simulated total=8.5
+AUD_c9e8a3df8ef0,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0444,pending,ai_graded,version=1 source=offline_simulated total=65.0
+AUD_97febd41d0f0,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0445,pending,ai_graded,version=1 source=offline_simulated total=43.0
+AUD_fa85951ef676,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0446,pending,ai_graded,version=1 source=offline_simulated total=90.0
+AUD_f17d9da84533,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0447,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_a49c6c56af69,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0448,pending,ai_graded,version=1 source=offline_simulated total=15.0
+AUD_4b211c62e265,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0449,pending,ai_graded,version=1 source=offline_simulated total=68.0
+AUD_1db6a5b077e0,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0450,pending,ai_graded,version=1 source=offline_simulated total=40.5
+AUD_09b4508e3155,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0451,pending,ai_graded,version=1 source=offline_simulated total=44.0
+AUD_e70540515fbe,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0452,pending,ai_graded,version=1 source=offline_simulated total=16.0
+AUD_c50f605e4e4e,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0453,pending,ai_graded,version=1 source=offline_simulated total=39.5
+AUD_79a7fe6b0d69,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0454,pending,ai_graded,version=1 source=offline_simulated total=89.0
+AUD_803fb7ba4f97,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0455,pending,ai_graded,version=1 source=offline_simulated total=85.0
+AUD_ad1e98626325,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0456,pending,ai_graded,version=1 source=offline_simulated total=38.5
+AUD_ffddef6448e9,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0457,pending,ai_graded,version=1 source=offline_simulated total=85.0
+AUD_1668fc6d46a5,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0458,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_0098dce9a7fa,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0459,pending,ai_graded,version=1 source=offline_simulated total=64.5
+AUD_169a34d23724,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0460,pending,ai_graded,version=1 source=offline_simulated total=81.5
+AUD_f0fdcd97b0d5,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0461,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_411ce4c6d4a0,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0462,pending,ai_graded,version=1 source=offline_simulated total=32.0
+AUD_241c80c80a30,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0463,pending,ai_graded,version=1 source=offline_simulated total=85.0
+AUD_13dac73c7ae8,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0464,pending,ai_graded,version=1 source=offline_simulated total=8.5
+AUD_102531e75027,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0465,pending,ai_graded,version=1 source=offline_simulated total=18.5
+AUD_6f446c88a5e8,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0466,pending,ai_graded,version=1 source=offline_simulated total=76.0
+AUD_adcd23a5c72e,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0467,pending,ai_graded,version=1 source=offline_simulated total=80.5
+AUD_c69d31ecc7be,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0468,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_cff4d83a2946,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0469,pending,ai_graded,version=1 source=offline_simulated total=86.0
+AUD_243138d02648,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0470,pending,ai_graded,version=1 source=offline_simulated total=14.5
+AUD_854ab47e1b18,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0471,pending,ai_graded,version=1 source=offline_simulated total=46.5
+AUD_f0b37271c77c,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0472,pending,ai_graded,version=1 source=offline_simulated total=87.5
+AUD_0a69b14ecd48,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0473,pending,ai_graded,version=1 source=offline_simulated total=95.5
+AUD_1794bb704dec,2026-12-06T10:19:55+00:00,seed_script,system,ai_evaluated,SUB0474,pending,ai_graded,version=1 source=offline_simulated total=62.0
+AUD_051de32b95ba,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0475,pending,ai_graded,version=1 source=offline_simulated total=12.0
+AUD_930388391029,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0476,pending,ai_graded,version=1 source=offline_simulated total=73.0
+AUD_ef34746bd3bc,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0477,pending,ai_graded,version=1 source=offline_simulated total=76.0
+AUD_b29f8ef0b4f7,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0478,pending,ai_graded,version=1 source=offline_simulated total=72.0
+AUD_bf976e3f450a,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0479,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_4616b967ce83,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0480,pending,ai_graded,version=1 source=offline_simulated total=76.0
+AUD_512351e3e897,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0481,pending,ai_graded,version=1 source=offline_simulated total=71.0
+AUD_dc3bf9746531,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0482,pending,ai_graded,version=1 source=offline_simulated total=63.5
+AUD_a5b17610ffcc,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0483,pending,ai_graded,version=1 source=offline_simulated total=18.5
+AUD_9ed729aea006,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0484,pending,ai_graded,version=1 source=offline_simulated total=71.5
+AUD_4a7b0fc37b98,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0485,pending,ai_graded,version=1 source=offline_simulated total=41.5
+AUD_5c4bc5219e74,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0486,pending,ai_graded,version=1 source=offline_simulated total=59.0
+AUD_809f0bc2a39e,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0487,pending,ai_graded,version=1 source=offline_simulated total=37.0
+AUD_ff4e5e25d7cb,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0488,pending,ai_graded,version=1 source=offline_simulated total=30.0
+AUD_7c8107da61ec,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0489,pending,ai_graded,version=1 source=offline_simulated total=45.5
+AUD_d8eaf30b5a1f,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0490,pending,ai_graded,version=1 source=offline_simulated total=75.0
+AUD_5f31a3a234f8,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0491,pending,ai_graded,version=1 source=offline_simulated total=95.0
+AUD_0b2acf8c8087,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0492,pending,ai_graded,version=1 source=offline_simulated total=18.5
+AUD_caace1289fd9,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0493,pending,ai_graded,version=1 source=offline_simulated total=81.0
+AUD_cabd9bd10f9d,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0494,pending,ai_graded,version=1 source=offline_simulated total=63.5
+AUD_922b7b43ed4b,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0495,pending,ai_graded,version=1 source=offline_simulated total=58.0
+AUD_89f64316f2e3,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0496,pending,ai_graded,version=1 source=offline_simulated total=13.0
+AUD_65b04232ee19,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0497,pending,ai_graded,version=1 source=offline_simulated total=33.5
+AUD_b25af8b7a7a7,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0498,pending,ai_graded,version=1 source=offline_simulated total=73.5
+AUD_c076e8bcc4e1,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0499,pending,ai_graded,version=1 source=offline_simulated total=9.5
+AUD_7943a5505e74,2026-12-06T10:19:56+00:00,seed_script,system,ai_evaluated,SUB0500,pending,ai_graded,version=1 source=offline_simulated total=13.0
+AUD_9c52907cac11,2026-12-06T10:30:34+00:00,USR_04f94998eb68,ADMIN,login_success,,,,username=admin
+AUD_122114500786,2026-12-06T10:30:47+00:00,USR_04f94998eb68,ADMIN,login_success,,,,username=admin
+AUD_ffd51dd7a598,2026-12-06T10:40:33+00:00,USR_04f94998eb68,ADMIN,login_success,,,,username=admin
+AUD_191b96727bf8,2026-12-06T10:45:05+00:00,USR_04f94998eb68,ADMIN,assignment_created,,,,A101
+AUD_72e96a7993b1,2026-12-06T10:45:38+00:00,USR_04f94998eb68,ADMIN,assignment_edited,,,,A005
+AUD_cbb06f7ea998,2026-12-06T10:53:49+00:00,USR_04f94998eb68,ADMIN,user_created,,,,username=s0015 role=TEACHER
+AUD_e7584be58462,2026-12-06T10:56:13+00:00,USR_04f94998eb68,ADMIN,login_success,,,,username=admin
+AUD_b39eaaa68a50,2026-12-06T10:56:50+00:00,USR_04f94998eb68,ADMIN,login_success,,,,username=admin
+AUD_5fde448787ad,2026-12-06T11:01:59+00:00,USR_04f94998eb68,ADMIN,assignment_created,,,,A102
+AUD_d529aa1c6545,2026-12-06T11:02:13+00:00,USR_04f94998eb68,ADMIN,assignment_edited,,,,A001
+AUD_b8c08fb67517,2026-12-06T11:03:03+00:00,USR_04f94998eb68,ADMIN,plagiarism_cleared,SUB0004,,,vs SUB0311
+AUD_651f41d7fec9,2026-12-06T11:08:15+00:00,USR_04f94998eb68,ADMIN,user_created,,,,username=sneha role=TEACHER
+AUD_22f71b1a33d7,2026-12-06T11:08:38+00:00,USR_04f94998eb68,ADMIN,user_created,,,,username=swathi role=TEACHER
+AUD_8c1832787c4c,2026-12-06T11:09:02+00:00,USR_04f94998eb68,ADMIN,user_created,,,,username=deepaa role=TEACHER
+AUD_4d02049f3b08,2026-12-06T11:09:43+00:00,USR_04f94998eb68,ADMIN,role_changed,,ADMIN,ADMIN,user=USR_04f94998eb68

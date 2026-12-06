@@ -1,0 +1,9 @@
+This essay examines network protocols. The main question is how TCP handshake and latency affect the results.
+
+The concept of TCP handshake connects directly to latency and to packet loss. A worked example makes this concrete: applying TCP handshake to a sample case reveals why packet loss matters. I first assumed TCP handshake was simple, but the details of latency proved otherwise.
+
+Finally, packet loss is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying TCP handshake to a sample case reveals why packet loss matters.
+
+Finally, A worked example makes this concrete: applying latency to a sample case reveals why TCP handshake matters. This supports the argument that packet loss is not optional.
+
+In conclusion, network protocols depends on TCP handshake, latency and packet loss, and each shapes the final result.

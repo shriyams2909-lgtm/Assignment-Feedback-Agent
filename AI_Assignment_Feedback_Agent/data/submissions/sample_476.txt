@@ -1,0 +1,7 @@
+In this piece I explore dynamic arrays. The main question is how resizing and amortised cost affect the results.
+
+The concept of resizing connects directly to amortised cost and to capacity. It is very useful in general. Working through amortised cost step by step made the link to capacity much clearer to me.
+
+Building on this, capacity is the first idea to understand, because it sets the basic rules. For example, a small class exercise on amortised cost showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding resizing improves work on dynamic arrays.

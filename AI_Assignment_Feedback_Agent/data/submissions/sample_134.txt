@@ -1,0 +1,7 @@
+Matrix multiplication matters because it shapes how people solve real problems. The main question is how dimensions and associativity affect the results.
+
+A central idea is dimensions, which determines how the rest of the work proceeds. There are many things to say about it. Working through associativity step by step made the link to determinant much clearer to me.
+
+Another point is that The concept of determinant connects directly to dimensions and to associativity. Consider a common scenario where associativity is ignored; the outcome is predictable and avoidable.
+
+To sum up, the evidence shows that understanding dimensions improves work on matrix multiplication.

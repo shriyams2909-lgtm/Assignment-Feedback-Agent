@@ -1,0 +1,7 @@
+Version control systems matters because it shapes how people solve real problems. The main question is how commits and branches affect the results.
+
+A central idea is commits, which determines how the rest of the work proceeds. People use it in different ways. I first assumed commits was simple, but the details of branches proved otherwise.
+
+Another point is that The concept of merge conflicts connects directly to commits and to branches. For example, a small class exercise on branches showed clear improvement after students revised their work.
+
+In conclusion, version control systems depends on commits, branches and merge conflicts, and each shapes the final result.

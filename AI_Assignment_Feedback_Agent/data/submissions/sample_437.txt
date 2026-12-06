@@ -1,0 +1,9 @@
+Reinforcement learning matters because it shapes how people solve real problems. The main question is how reward and policy affect the results.
+
+The concept of reward connects directly to policy and to exploration. A worked example makes this concrete: applying reward to a sample case reveals why exploration matters. My view is that the debate about exploration often ignores practical constraints.
+
+Another point is that exploration is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying reward to a sample case reveals why exploration matters.
+
+Moreover, For example, a small class exercise on exploration showed clear improvement after students revised their work. This supports the argument that exploration is not optional.
+
+To sum up, the evidence shows that understanding reward improves work on reinforcement learning.

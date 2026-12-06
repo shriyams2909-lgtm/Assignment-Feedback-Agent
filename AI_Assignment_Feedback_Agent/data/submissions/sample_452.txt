@@ -1,0 +1,5 @@
+In this piece I explore disjoint sets.
+
+It is very useful in general. It is very useful in general. union by rank is one of the ideas.
+
+There are many things to say about it. path compression is also mentioned.

@@ -1,0 +1,7 @@
+Decision trees matters because it shapes how people solve real problems. The main question is how entropy and splits affect the results.
+
+The concept of entropy connects directly to splits and to overfitting. People use it in different ways. Small details, such as how splits is measured, can change the conclusion entirely.
+
+Moreover, The concept of overfitting connects directly to entropy and to splits. For example, a small class exercise on splits showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding entropy improves work on decision trees.

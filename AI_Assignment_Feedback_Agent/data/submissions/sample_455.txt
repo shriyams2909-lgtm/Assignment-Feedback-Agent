@@ -1,0 +1,9 @@
+Matrix multiplication matters because it shapes how people solve real problems. The main question is how dimensions and associativity affect the results.
+
+dimensions is the first idea to understand, because it sets the basic rules. Consider a common scenario where associativity is ignored; the outcome is predictable and avoidable. A reader who has not seen dimensions in practice may miss why associativity matters.
+
+Building on this, The concept of determinant connects directly to dimensions and to associativity. Consider a common scenario where associativity is ignored; the outcome is predictable and avoidable.
+
+Another point is that Consider a common scenario where determinant is ignored; the outcome is predictable and avoidable. This supports the argument that determinant is not optional.
+
+In conclusion, matrix multiplication depends on dimensions, associativity and determinant, and each shapes the final result.

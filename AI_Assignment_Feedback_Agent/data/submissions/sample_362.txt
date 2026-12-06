@@ -1,0 +1,5 @@
+Operating system scheduling matters because it shapes how people solve real problems.
+
+There are many things to say about it. It is very useful in general. round robin is one of the ideas.
+
+It is very useful in general. priority is also mentioned.

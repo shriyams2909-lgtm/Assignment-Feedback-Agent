@@ -1,0 +1,9 @@
+In this piece I explore version control systems. The main question is how commits and branches affect the results.
+
+The concept of commits connects directly to branches and to merge conflicts. For example, a small class exercise on branches showed clear improvement after students revised their work. Several colleagues disagreed about commits, which made the analysis more useful.
+
+Finally, merge conflicts is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying commits to a sample case reveals why merge conflicts matters.
+
+Another point is that A worked example makes this concrete: applying branches to a sample case reveals why commits matters. This supports the argument that merge conflicts is not optional.
+
+To sum up, the evidence shows that understanding commits improves work on version control systems.

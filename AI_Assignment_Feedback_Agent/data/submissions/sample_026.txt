@@ -1,0 +1,9 @@
+Hash tables matters because it shapes how people solve real problems. The main question is how collisions and load factor affect the results.
+
+collisions is the first idea to understand, because it sets the basic rules. Consider a common scenario where load factor is ignored; the outcome is predictable and avoidable. My view is that the debate about hash function often ignores practical constraints.
+
+In addition, The concept of hash function connects directly to collisions and to load factor. For example, a small class exercise on load factor showed clear improvement after students revised their work.
+
+Building on this, Consider a common scenario where hash function is ignored; the outcome is predictable and avoidable. This supports the argument that hash function is not optional.
+
+To sum up, the evidence shows that understanding collisions improves work on hash tables.

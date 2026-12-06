@@ -1,0 +1,7 @@
+This essay examines probability distributions. The main question is how expected value and variance affect the results.
+
+A central idea is expected value, which determines how the rest of the work proceeds. People use it in different ways. My view is that the debate about normal curve often ignores practical constraints.
+
+Building on this, A central idea is normal curve, which determines how the rest of the work proceeds. A worked example makes this concrete: applying expected value to a sample case reveals why normal curve matters.
+
+To sum up, the evidence shows that understanding expected value improves work on probability distributions.

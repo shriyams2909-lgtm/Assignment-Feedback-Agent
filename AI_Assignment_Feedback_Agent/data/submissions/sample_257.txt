@@ -1,0 +1,7 @@
+In this piece I explore linear regression. The main question is how least squares and residuals affect the results.
+
+The concept of least squares connects directly to residuals and to coefficients. It is very useful in general. Small details, such as how residuals is measured, can change the conclusion entirely.
+
+In addition, A central idea is coefficients, which determines how the rest of the work proceeds. A worked example makes this concrete: applying least squares to a sample case reveals why coefficients matters.
+
+In conclusion, linear regression depends on least squares, residuals and coefficients, and each shapes the final result.

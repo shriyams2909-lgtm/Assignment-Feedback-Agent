@@ -1,0 +1,7 @@
+Reinforcement learning matters because it shapes how people solve real problems. The main question is how reward and policy affect the results.
+
+The concept of reward connects directly to policy and to exploration. There are many things to say about it. Small details, such as how policy is measured, can change the conclusion entirely.
+
+In addition, exploration is the first idea to understand, because it sets the basic rules. For example, a small class exercise on policy showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding reward improves work on reinforcement learning.

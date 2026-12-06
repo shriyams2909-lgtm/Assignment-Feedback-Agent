@@ -1,0 +1,5 @@
+This essay examines web application security.
+
+It is very useful in general. It is very useful in general. input validation is one of the ideas.
+
+It is an important topic. sessions is also mentioned.

@@ -1,0 +1,5 @@
+This essay examines balanced trees.
+
+It is an important topic. It is an important topic. AVL is one of the ideas.
+
+People use it in different ways. height is also mentioned.

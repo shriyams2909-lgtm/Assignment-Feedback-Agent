@@ -1,0 +1,7 @@
+Probability distributions matters because it shapes how people solve real problems. The main question is how expected value and variance affect the results.
+
+The concept of expected value connects directly to variance and to normal curve. People use it in different ways. A reader who has not seen expected value in practice may miss why variance matters.
+
+Finally, The concept of normal curve connects directly to expected value and to variance. For example, a small class exercise on variance showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding expected value improves work on probability distributions.

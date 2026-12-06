@@ -1,0 +1,7 @@
+Graph traversal matters because it shapes how people solve real problems. The main question is how breadth-first and depth-first affect the results.
+
+A central idea is breadth-first, which determines how the rest of the work proceeds. It is an important topic. I first assumed breadth-first was simple, but the details of depth-first proved otherwise.
+
+In addition, adjacency list is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying breadth-first to a sample case reveals why adjacency list matters.
+
+In conclusion, graph traversal depends on breadth-first, depth-first and adjacency list, and each shapes the final result.

@@ -1,0 +1,7 @@
+Eigenvalues matters because it shapes how people solve real problems. The main question is how characteristic polynomial and eigenvectors affect the results.
+
+The concept of characteristic polynomial connects directly to eigenvectors and to diagonalisation. People use it in different ways. Small details, such as how eigenvectors is measured, can change the conclusion entirely.
+
+Building on this, The concept of diagonalisation connects directly to characteristic polynomial and to eigenvectors. For example, a small class exercise on eigenvectors showed clear improvement after students revised their work.
+
+In conclusion, eigenvalues depends on characteristic polynomial, eigenvectors and diagonalisation, and each shapes the final result.

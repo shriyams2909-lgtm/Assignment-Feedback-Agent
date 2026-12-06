@@ -1,0 +1,5 @@
+Heaps and priority queues matters because it shapes how people solve real problems.
+
+People use it in different ways. There are many things to say about it. heapify is one of the ideas.
+
+There are many things to say about it. extract-min is also mentioned.

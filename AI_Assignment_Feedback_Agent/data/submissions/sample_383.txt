@@ -1,0 +1,7 @@
+This essay examines database indexing. The main question is how B-tree and query plans affect the results.
+
+A central idea is B-tree, which determines how the rest of the work proceeds. There are many things to say about it. A reader who has not seen B-tree in practice may miss why query plans matters.
+
+Building on this, A central idea is write overhead, which determines how the rest of the work proceeds. A worked example makes this concrete: applying B-tree to a sample case reveals why write overhead matters.
+
+To sum up, the evidence shows that understanding B-tree improves work on database indexing.

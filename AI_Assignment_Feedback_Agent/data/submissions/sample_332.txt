@@ -1,0 +1,7 @@
+In this piece I explore reinforcement learning. The main question is how reward and policy affect the results.
+
+A central idea is reward, which determines how the rest of the work proceeds. It is an important topic. Small details, such as how policy is measured, can change the conclusion entirely.
+
+Building on this, exploration is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying reward to a sample case reveals why exploration matters.
+
+In conclusion, reinforcement learning depends on reward, policy and exploration, and each shapes the final result.

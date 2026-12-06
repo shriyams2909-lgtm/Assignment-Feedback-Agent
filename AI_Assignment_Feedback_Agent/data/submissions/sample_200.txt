@@ -1,0 +1,7 @@
+In this piece I explore natural language processing. The main question is how tokenisation and embeddings affect the results.
+
+A central idea is tokenisation, which determines how the rest of the work proceeds. People use it in different ways. Small details, such as how embeddings is measured, can change the conclusion entirely.
+
+In addition, The concept of context connects directly to tokenisation and to embeddings. Consider a common scenario where embeddings is ignored; the outcome is predictable and avoidable.
+
+In conclusion, natural language processing depends on tokenisation, embeddings and context, and each shapes the final result.

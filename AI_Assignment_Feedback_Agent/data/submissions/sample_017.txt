@@ -1,0 +1,7 @@
+Operating system scheduling matters because it shapes how people solve real problems. The main question is how round robin and priority affect the results.
+
+round robin is the first idea to understand, because it sets the basic rules. It is very useful in general. Several colleagues disagreed about round robin, which made the analysis more useful.
+
+Building on this, The concept of context switching connects directly to round robin and to priority. For example, a small class exercise on priority showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding round robin improves work on operating system scheduling.

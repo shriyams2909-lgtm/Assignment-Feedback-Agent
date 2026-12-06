@@ -1,0 +1,9 @@
+Binary search trees matters because it shapes how people solve real problems. The main question is how balance and traversal affect the results.
+
+The concept of balance connects directly to traversal and to rotations. A worked example makes this concrete: applying balance to a sample case reveals why rotations matters. Working through traversal step by step made the link to rotations much clearer to me.
+
+Moreover, rotations is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying balance to a sample case reveals why rotations matters.
+
+Another point is that Consider a common scenario where rotations is ignored; the outcome is predictable and avoidable. This supports the argument that rotations is not optional.
+
+In conclusion, binary search trees depends on balance, traversal and rotations, and each shapes the final result.

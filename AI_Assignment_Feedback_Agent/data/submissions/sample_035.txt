@@ -1,0 +1,7 @@
+This essay examines linked lists. The main question is how pointers and insertion affect the results.
+
+pointers is the first idea to understand, because it sets the basic rules. People use it in different ways. Working through insertion step by step made the link to reversal much clearer to me.
+
+Another point is that The concept of reversal connects directly to pointers and to insertion. For example, a small class exercise on insertion showed clear improvement after students revised their work.
+
+In conclusion, linked lists depends on pointers, insertion and reversal, and each shapes the final result.

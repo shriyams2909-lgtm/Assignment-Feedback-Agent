@@ -1,0 +1,7 @@
+This essay examines search algorithms. The main question is how heuristics and A-star affect the results.
+
+heuristics is the first idea to understand, because it sets the basic rules. There are many things to say about it. My view is that the debate about admissibility often ignores practical constraints.
+
+Another point is that admissibility is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying heuristics to a sample case reveals why admissibility matters.
+
+In conclusion, search algorithms depends on heuristics, A-star and admissibility, and each shapes the final result.

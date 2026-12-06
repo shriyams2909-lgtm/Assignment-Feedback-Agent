@@ -1,0 +1,5 @@
+This essay examines binary search trees.
+
+People use it in different ways. People use it in different ways. balance is one of the ideas.
+
+There are many things to say about it. traversal is also mentioned.

@@ -1,0 +1,7 @@
+This essay examines probability distributions. The main question is how expected value and variance affect the results.
+
+The concept of expected value connects directly to variance and to normal curve. There are many things to say about it. From my own experience, the most surprising part was how variance changed the outcome.
+
+In addition, normal curve is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying expected value to a sample case reveals why normal curve matters.
+
+In conclusion, probability distributions depends on expected value, variance and normal curve, and each shapes the final result.

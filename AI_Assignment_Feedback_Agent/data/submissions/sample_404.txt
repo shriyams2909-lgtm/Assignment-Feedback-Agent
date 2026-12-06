@@ -1,0 +1,7 @@
+In this piece I explore software testing. The main question is how unit tests and coverage affect the results.
+
+The concept of unit tests connects directly to coverage and to regression. People use it in different ways. I first assumed unit tests was simple, but the details of coverage proved otherwise.
+
+Another point is that The concept of regression connects directly to unit tests and to coverage. A worked example makes this concrete: applying unit tests to a sample case reveals why regression matters.
+
+In conclusion, software testing depends on unit tests, coverage and regression, and each shapes the final result.

@@ -1,0 +1,7 @@
+This essay examines combinatorics. The main question is how permutations and combinations affect the results.
+
+permutations is the first idea to understand, because it sets the basic rules. There are many things to say about it. The trade-off between permutations and counting is where most of the difficulty lies.
+
+Moreover, A central idea is counting, which determines how the rest of the work proceeds. A worked example makes this concrete: applying permutations to a sample case reveals why counting matters.
+
+To sum up, the evidence shows that understanding permutations improves work on combinatorics.

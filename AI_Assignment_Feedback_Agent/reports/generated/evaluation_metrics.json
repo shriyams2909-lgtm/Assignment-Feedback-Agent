@@ -1,0 +1,79 @@
+{
+  "targets": {
+    "rubric_alignment_pct": 90.0,
+    "feedback_specificity": 4.0,
+    "tone_appropriateness": 4.0,
+    "plagiarism_precision_pct": 80.0,
+    "grading_time_reduction_pct": 80.0
+  },
+  "results": {
+    "rubric_alignment_pct": 57.8,
+    "feedback_specificity": 4.84,
+    "tone_appropriateness": 5.0,
+    "plagiarism_precision_pct": 21.4,
+    "grading_time_reduction_pct": 80.0
+  },
+  "status": {
+    "rubric_alignment_pct": "not met",
+    "feedback_specificity": "met",
+    "tone_appropriateness": "met",
+    "plagiarism_precision_pct": "not met",
+    "grading_time_reduction_pct": "met (assumption-based, not measured)"
+  },
+  "details": {
+    "rubric_alignment": {
+      "value": 57.8,
+      "n": 500,
+      "tolerance_marks_note": "\u00b110% of each assignment's maximum marks",
+      "mean_absolute_error_pct": 10.8,
+      "label": "SIMULATED reference grades"
+    },
+    "quality": {
+      "feedback_specificity_mean": 4.84,
+      "tone_mean": 5.0,
+      "n": 500,
+      "method": "automated rule-based proxy (not human raters)"
+    },
+    "plagiarism": {
+      "value": 21.4,
+      "true_positives": 15,
+      "false_positives": 55,
+      "false_negatives": 0,
+      "recall_pct": 100.0,
+      "labelled_pairs": 15,
+      "flagged_pairs": 70,
+      "note": "Unlabelled flagged pairs are counted as false positives (conservative)."
+    },
+    "grading_time": {
+      "value": 80.0,
+      "assumed_manual_minutes": 10.0,
+      "assumed_review_minutes": 2.0,
+      "measured_machine_seconds_per_submission": 0.0,
+      "sensitivity": [
+        {
+          "review_minutes": 1.0,
+          "reduction_pct": 90.0
+        },
+        {
+          "review_minutes": 2.0,
+          "reduction_pct": 80.0
+        },
+        {
+          "review_minutes": 4.0,
+          "reduction_pct": 60.0
+        },
+        {
+          "review_minutes": 6.0,
+          "reduction_pct": 40.0
+        },
+        {
+          "review_minutes": 8.0,
+          "reduction_pct": 20.0
+        }
+      ],
+      "note": "Manual time and review time are ASSUMPTIONS. No real timing study has been run."
+    },
+    "evaluations_counted": 500,
+    "simulated_grades": true
+  }
+}

@@ -1,0 +1,7 @@
+In this piece I explore eigenvalues. The main question is how characteristic polynomial and eigenvectors affect the results.
+
+The concept of characteristic polynomial connects directly to eigenvectors and to diagonalisation. People use it in different ways. My view is that the debate about diagonalisation often ignores practical constraints.
+
+Moreover, A central idea is diagonalisation, which determines how the rest of the work proceeds. A worked example makes this concrete: applying characteristic polynomial to a sample case reveals why diagonalisation matters.
+
+In conclusion, eigenvalues depends on characteristic polynomial, eigenvectors and diagonalisation, and each shapes the final result.

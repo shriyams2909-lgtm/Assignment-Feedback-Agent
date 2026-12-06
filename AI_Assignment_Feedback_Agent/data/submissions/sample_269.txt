@@ -1,0 +1,7 @@
+In this piece I explore heaps and priority queues. The main question is how heapify and extract-min affect the results.
+
+heapify is the first idea to understand, because it sets the basic rules. It is very useful in general. Working through extract-min step by step made the link to insertion much clearer to me.
+
+Another point is that insertion is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying heapify to a sample case reveals why insertion matters.
+
+To sum up, the evidence shows that understanding heapify improves work on heaps and priority queues.

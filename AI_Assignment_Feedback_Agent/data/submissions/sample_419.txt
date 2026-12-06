@@ -1,0 +1,9 @@
+Graph theory matters because it shapes how people solve real problems. The main question is how vertices and edges affect the results.
+
+vertices is the first idea to understand, because it sets the basic rules. Consider a common scenario where edges is ignored; the outcome is predictable and avoidable. From my own experience, the most surprising part was how edges changed the outcome.
+
+Building on this, The concept of shortest path connects directly to vertices and to edges. Consider a common scenario where edges is ignored; the outcome is predictable and avoidable.
+
+Building on this, A worked example makes this concrete: applying edges to a sample case reveals why vertices matters. This supports the argument that shortest path is not optional.
+
+In conclusion, graph theory depends on vertices, edges and shortest path, and each shapes the final result.

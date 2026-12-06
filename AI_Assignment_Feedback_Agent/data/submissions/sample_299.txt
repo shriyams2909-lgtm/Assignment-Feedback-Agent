@@ -1,0 +1,7 @@
+Sequences and series matters because it shapes how people solve real problems. The main question is how convergence and limits affect the results.
+
+A central idea is convergence, which determines how the rest of the work proceeds. There are many things to say about it. A reader who has not seen convergence in practice may miss why limits matters.
+
+Building on this, ratio test is the first idea to understand, because it sets the basic rules. Consider a common scenario where limits is ignored; the outcome is predictable and avoidable.
+
+In conclusion, sequences and series depends on convergence, limits and ratio test, and each shapes the final result.

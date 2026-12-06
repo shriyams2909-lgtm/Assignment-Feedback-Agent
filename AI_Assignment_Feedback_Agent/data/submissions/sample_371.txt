@@ -1,0 +1,7 @@
+In this piece I explore model evaluation. The main question is how precision and recall affect the results.
+
+The concept of precision connects directly to recall and to cross-validation. It is very useful in general. A reader who has not seen precision in practice may miss why recall matters.
+
+Finally, cross-validation is the first idea to understand, because it sets the basic rules. Consider a common scenario where recall is ignored; the outcome is predictable and avoidable.
+
+In conclusion, model evaluation depends on precision, recall and cross-validation, and each shapes the final result.

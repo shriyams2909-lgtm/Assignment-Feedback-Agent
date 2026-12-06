@@ -1,0 +1,9 @@
+In this piece I explore tries. The main question is how prefix search and nodes affect the results.
+
+prefix search is the first idea to understand, because it sets the basic rules. For example, a small class exercise on nodes showed clear improvement after students revised their work. A reader who has not seen prefix search in practice may miss why nodes matters.
+
+Finally, memory use is the first idea to understand, because it sets the basic rules. For example, a small class exercise on nodes showed clear improvement after students revised their work.
+
+Finally, A worked example makes this concrete: applying nodes to a sample case reveals why prefix search matters. This supports the argument that memory use is not optional.
+
+In conclusion, tries depends on prefix search, nodes and memory use, and each shapes the final result.

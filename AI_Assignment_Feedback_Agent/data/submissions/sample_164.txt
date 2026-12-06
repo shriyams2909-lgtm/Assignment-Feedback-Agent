@@ -1,0 +1,9 @@
+This essay examines user interface design. The main question is how usability and feedback affect the results.
+
+The concept of usability connects directly to feedback and to accessibility. Consider a common scenario where feedback is ignored; the outcome is predictable and avoidable. I first assumed usability was simple, but the details of feedback proved otherwise.
+
+Another point is that accessibility is the first idea to understand, because it sets the basic rules. For example, a small class exercise on feedback showed clear improvement after students revised their work.
+
+Moreover, A worked example makes this concrete: applying feedback to a sample case reveals why usability matters. This supports the argument that accessibility is not optional.
+
+In conclusion, user interface design depends on usability, feedback and accessibility, and each shapes the final result.

@@ -1,0 +1,7 @@
+Combinatorics matters because it shapes how people solve real problems. The main question is how permutations and combinations affect the results.
+
+A central idea is permutations, which determines how the rest of the work proceeds. There are many things to say about it. Working through combinations step by step made the link to counting much clearer to me.
+
+Finally, The concept of counting connects directly to permutations and to combinations. A worked example makes this concrete: applying permutations to a sample case reveals why counting matters.
+
+To sum up, the evidence shows that understanding permutations improves work on combinatorics.

@@ -1,0 +1,5 @@
+Model evaluation matters because it shapes how people solve real problems.
+
+There are many things to say about it. It is very useful in general. precision is one of the ideas.
+
+There are many things to say about it. recall is also mentioned.

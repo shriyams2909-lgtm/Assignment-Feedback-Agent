@@ -1,0 +1,7 @@
+Rest api design matters because it shapes how people solve real problems. The main question is how resources and status codes affect the results.
+
+The concept of resources connects directly to status codes and to versioning. There are many things to say about it. A reader who has not seen resources in practice may miss why status codes matters.
+
+Building on this, The concept of versioning connects directly to resources and to status codes. For example, a small class exercise on status codes showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding resources improves work on REST API design.

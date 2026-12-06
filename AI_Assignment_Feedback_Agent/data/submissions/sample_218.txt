@@ -1,0 +1,7 @@
+In this piece I explore computer vision. The main question is how convolution and features affect the results.
+
+A central idea is convolution, which determines how the rest of the work proceeds. It is very useful in general. I first assumed convolution was simple, but the details of features proved otherwise.
+
+Building on this, A central idea is image classification, which determines how the rest of the work proceeds. A worked example makes this concrete: applying convolution to a sample case reveals why image classification matters.
+
+In conclusion, computer vision depends on convolution, features and image classification, and each shapes the final result.

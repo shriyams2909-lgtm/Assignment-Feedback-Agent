@@ -1,0 +1,7 @@
+This essay examines ethics in AI. The main question is how bias and transparency affect the results.
+
+The concept of bias connects directly to transparency and to accountability. It is an important topic. Small details, such as how transparency is measured, can change the conclusion entirely.
+
+Moreover, The concept of accountability connects directly to bias and to transparency. For example, a small class exercise on transparency showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding bias improves work on ethics in AI.

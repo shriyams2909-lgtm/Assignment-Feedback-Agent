@@ -1,0 +1,5 @@
+This essay examines heaps and priority queues.
+
+There are many things to say about it. It is very useful in general. heapify is one of the ideas.
+
+It is very useful in general. extract-min is also mentioned.

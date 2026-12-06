@@ -1,0 +1,9 @@
+In this piece I explore ethics in AI. The main question is how bias and transparency affect the results.
+
+bias is the first idea to understand, because it sets the basic rules. Consider a common scenario where transparency is ignored; the outcome is predictable and avoidable. A reader who has not seen bias in practice may miss why transparency matters.
+
+In addition, The concept of accountability connects directly to bias and to transparency. For example, a small class exercise on transparency showed clear improvement after students revised their work.
+
+Building on this, Consider a common scenario where accountability is ignored; the outcome is predictable and avoidable. This supports the argument that accountability is not optional.
+
+To sum up, the evidence shows that understanding bias improves work on ethics in AI.

@@ -1,0 +1,7 @@
+This essay examines electric circuits. The main question is how resistance and current affect the results.
+
+resistance is the first idea to understand, because it sets the basic rules. There are many things to say about it. My view is that the debate about voltage often ignores practical constraints.
+
+Building on this, voltage is the first idea to understand, because it sets the basic rules. Consider a common scenario where current is ignored; the outcome is predictable and avoidable.
+
+To sum up, the evidence shows that understanding resistance improves work on electric circuits.

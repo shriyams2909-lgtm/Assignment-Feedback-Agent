@@ -1,0 +1,9 @@
+This essay examines eigenvalues. The main question is how characteristic polynomial and eigenvectors affect the results.
+
+characteristic polynomial is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying characteristic polynomial to a sample case reveals why diagonalisation matters. A reader who has not seen characteristic polynomial in practice may miss why eigenvectors matters.
+
+Finally, diagonalisation is the first idea to understand, because it sets the basic rules. For example, a small class exercise on eigenvectors showed clear improvement after students revised their work.
+
+Another point is that Consider a common scenario where diagonalisation is ignored; the outcome is predictable and avoidable. This supports the argument that diagonalisation is not optional.
+
+To sum up, the evidence shows that understanding characteristic polynomial improves work on eigenvalues.

@@ -1,0 +1,7 @@
+Tries matters because it shapes how people solve real problems. The main question is how prefix search and nodes affect the results.
+
+The concept of prefix search connects directly to nodes and to memory use. People use it in different ways. A reader who has not seen prefix search in practice may miss why nodes matters.
+
+Building on this, A central idea is memory use, which determines how the rest of the work proceeds. For example, a small class exercise on nodes showed clear improvement after students revised their work.
+
+To sum up, the evidence shows that understanding prefix search improves work on tries.

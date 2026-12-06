@@ -1,0 +1,9 @@
+In this piece I explore neural networks. The main question is how hidden layers and backpropagation affect the results.
+
+A central idea is hidden layers, which determines how the rest of the work proceeds. Consider a common scenario where backpropagation is ignored; the outcome is predictable and avoidable. The trade-off between hidden layers and activation functions is where most of the difficulty lies.
+
+Finally, activation functions is the first idea to understand, because it sets the basic rules. For example, a small class exercise on backpropagation showed clear improvement after students revised their work.
+
+Moreover, Consider a common scenario where activation functions is ignored; the outcome is predictable and avoidable. This supports the argument that activation functions is not optional.
+
+In conclusion, neural networks depends on hidden layers, backpropagation and activation functions, and each shapes the final result.

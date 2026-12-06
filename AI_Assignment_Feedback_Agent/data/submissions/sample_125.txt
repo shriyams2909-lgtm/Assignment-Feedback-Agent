@@ -1,0 +1,7 @@
+Probability distributions matters because it shapes how people solve real problems. The main question is how expected value and variance affect the results.
+
+A central idea is expected value, which determines how the rest of the work proceeds. It is very useful in general. Several colleagues disagreed about expected value, which made the analysis more useful.
+
+Moreover, normal curve is the first idea to understand, because it sets the basic rules. A worked example makes this concrete: applying expected value to a sample case reveals why normal curve matters.
+
+In conclusion, probability distributions depends on expected value, variance and normal curve, and each shapes the final result.
